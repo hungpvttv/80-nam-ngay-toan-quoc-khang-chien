@@ -30,7 +30,7 @@ Bài ghim được ưu tiên trước; sau đó sắp xếp theo thứ tự ưu 
 
 ## Mạng xã hội
 
-Biên tập viên thêm thủ công đường dẫn video trong Pages CMS. Hỗ trợ YouTube Video, YouTube Shorts, Facebook Reels và TikTok Video. Mỗi mục có thể ẩn/hiện, ghim và sắp xếp.
+Biên tập viên thêm video tại **Pages CMS → Mạng xã hội → Add item**. Mỗi mục gồm tiêu đề, đường dẫn video gốc, nền tảng, ảnh đại diện (không bắt buộc) và mô tả ngắn (không bắt buộc). Hỗ trợ YouTube Video, YouTube Shorts, Facebook Reels và TikTok Video. Với YouTube, hệ thống tự lấy ảnh xem trước nếu không tải ảnh riêng; với Facebook và TikTok, nên tải ảnh đại diện lên. Mỗi video có thể ẩn/hiện, ghim ưu tiên và sắp xếp. Trên landing page, video hiển thị dạng thẻ ảnh 16:9 có nút phát; khi bấm sẽ mở video gốc trên nền tảng tương ứng.
 
 ## Triển khai GitHub Pages
 
