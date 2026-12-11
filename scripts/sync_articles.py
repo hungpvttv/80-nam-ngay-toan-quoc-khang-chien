@@ -114,15 +114,9 @@ def article_metadata(item):
         response = SESSION.get(url, timeout=25)
         response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
-        topic_present = any(
-            urlparse(urljoin(url, a.get("href", ""))).path.rstrip("/") == TOPIC_PATH
-            for a in soup.select("a[href]")
-        ) or TOPIC_PATH in response.text
-        # Video entries can be listed directly in the official topic feed
-        # without carrying the topic backlink on their own video detail page.
-        is_topic_video = urlparse(url).path.startswith("/video/")
-        if not topic_present and not is_topic_video:
-            return None
+        # Every URL collected from the official topic listing belongs in
+        # the landing page's Báo điện tử section. Do not require a backlink
+        # from the detail page: video and special content pages may omit it.
         def meta(*selectors):
             for selector in selectors:
                 tag = soup.select_one(selector)
