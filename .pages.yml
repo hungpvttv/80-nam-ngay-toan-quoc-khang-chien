@@ -1,0 +1,159 @@
+media:
+  - name: images
+    label: Hình ảnh
+    input: assets
+    output: assets
+    categories: [image]
+    extensions: [png, jpg, jpeg, webp, svg]
+    rename: safe
+
+content:
+  - name: site
+    label: Cấu hình trang
+    type: file
+    path: data/site.json
+    fields:
+      - name: header
+        type: object
+        label: Header
+        fields:
+          - name: logo
+            type: image
+            label: Logo chính thức
+            options:
+              media: images
+          - name: showNavigation
+            type: boolean
+            label: Hiển thị thanh điều hướng
+      - name: hero
+        type: object
+        label: Banner sự kiện
+        fields:
+          - name: desktopBanner
+            type: image
+            label: Banner Desktop
+            options:
+              media: images
+          - name: mobileBanner
+            type: image
+            label: Banner Mobile
+            options:
+              media: images
+      - name: seo
+        type: object
+        label: SEO và chia sẻ
+        fields:
+          - name: title
+            type: string
+            label: Tiêu đề SEO
+            required: true
+          - name: description
+            type: text
+            label: Mô tả SEO
+          - name: ogImage
+            type: image
+            label: Ảnh chia sẻ mạng xã hội
+            options:
+              media: images
+          - name: canonicalUrl
+            type: string
+            label: Đường dẫn chuẩn (Canonical)
+      - name: display
+        type: object
+        label: Hiển thị
+        fields:
+          - name: socialInitialCount
+            type: number
+            label: Số video hiển thị ban đầu
+      - name: footer
+        type: object
+        label: Footer
+        fields:
+          - name: description
+            type: text
+            label: Nội dung giới thiệu
+          - name: copyright
+            type: string
+            label: Dòng bản quyền
+
+  - name: articles
+    label: Báo điện tử
+    type: file
+    path: data/articles.json
+    list: true
+    fields:
+      - name: title
+        type: string
+        label: Tiêu đề bài báo
+        required: true
+      - name: url
+        type: string
+        label: Link bài viết
+        required: true
+      - name: source
+        type: string
+        label: Nguồn
+        default: Báo Thanh Hóa
+      - name: date
+        type: string
+        label: Ngày xuất bản
+      - name: image
+        type: image
+        label: Ảnh thumbnail
+        options:
+          media: images
+      - name: visible
+        type: boolean
+        label: Hiển thị
+        default: true
+      - name: pinned
+        type: boolean
+        label: Ghim lên đầu
+        default: false
+      - name: order
+        type: number
+        label: Thứ tự hiển thị
+        default: 100
+
+  - name: social
+    label: Mạng xã hội
+    type: file
+    path: data/social.json
+    list: true
+    fields:
+      - name: title
+        type: string
+        label: Tiêu đề video
+        required: true
+      - name: url
+        type: string
+        label: Link video
+        required: true
+      - name: type
+        type: select
+        label: Nền tảng
+        options:
+          values:
+            - YouTube Video
+            - YouTube Shorts
+            - Facebook Reels
+            - TikTok Video
+      - name: typeLabel
+        type: string
+        label: Nhãn hiển thị (nếu cần)
+      - name: visible
+        type: boolean
+        label: Hiển thị
+        default: true
+      - name: pinned
+        type: boolean
+        label: Ghim lên đầu
+        default: false
+      - name: order
+        type: number
+        label: Thứ tự hiển thị
+        default: 100
+
+settings:
+  content:
+    merge: true
