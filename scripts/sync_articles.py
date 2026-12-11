@@ -79,9 +79,17 @@ def fetch_listing(topic_url):
     visited = set()
     queue = [topic_url]
     page_number = 1
-    while queue and page_number <= 50:
-        url = queue.pop(0)
+    while page_number <= 50:
+        if queue:
+            url = queue.pop(0)
+        else:
+            # Fallback for sites whose “load more” control uses a page query parameter.
+            parsed = urlparse(topic_url)
+            params = parse_qs(parsed.query)
+            params["page"] = [str(page_number)]
+            url = urlunparse((parsed.scheme, parsed.netloc, parsed.path, parsed.params, urlencode(params, doseq=True), parsed.fragment))
         if url in visited:
+            page_number += 1
             continue
         visited.add(url)
         response = SESSION.get(url, timeout=30)
@@ -183,6 +191,11 @@ def main():
             return datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
         except ValueError:
             return 0
+    # Retain previously discovered topic articles if the publisher changes pagination or removes older cards.
+    known = {x.get("url"): x for x in results if x.get("url")}
+    for old in previous:
+        if isinstance(old, dict) and old.get("url") and old["url"] not in known:
+            results.append(old)
     results.sort(key=date_key, reverse=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
