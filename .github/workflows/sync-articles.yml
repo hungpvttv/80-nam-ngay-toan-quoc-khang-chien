@@ -3,9 +3,7 @@ name: Sync Báo Thanh Hóa topic articles
 on:
   push:
     paths:
-      - ".github/workflows/sync-articles.yml"
       - "scripts/sync_articles.py"
-      - "data/site.json"
   workflow_dispatch:
     inputs:
       payload:
@@ -34,6 +32,8 @@ jobs:
           python-version: "3.12"
       - name: Install scraper dependencies
         run: python -m pip install --disable-pip-version-check requests beautifulsoup4
+      - name: Refresh branch before syncing
+        run: git pull --rebase origin main
       - name: Fetch and merge topic articles
         run: python scripts/sync_articles.py
       - name: Commit updated articles when changed
@@ -45,6 +45,5 @@ jobs:
             echo "No article changes."
           else
             git commit -m "Sync articles from Báo Thanh Hóa topic"
-            git pull --rebase origin main
             git push
           fi
