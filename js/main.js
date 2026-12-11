@@ -23,10 +23,10 @@ function renderArticles(items){
 function youtubeId(value){
  try{
   const u=new URL(value);
-  const host=u.hostname.replace(/^www\\./,"").toLowerCase();
+  const host=u.hostname.replace(/^www\./,"").toLowerCase();
   if(host==="youtu.be")return u.pathname.split("/").filter(Boolean)[0]||"";
   if(!["youtube.com","m.youtube.com","youtube-nocookie.com"].includes(host))return"";
-  return u.searchParams.get("v")||u.pathname.match(/\\/(?:shorts|embed|live)\\/([^/?]+)/)?.[1]||"";
+  return u.searchParams.get("v")||u.pathname.match(/\/(?:shorts|embed|live)\//([^/?]+)/)?.[1]||"";
  }catch{return""}
 }
 function socialThumbnail(item){
