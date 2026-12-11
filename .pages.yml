@@ -58,6 +58,19 @@ content:
           - name: canonicalUrl
             type: string
             label: Đường dẫn chuẩn (Canonical)
+      - name: articles
+        type: object
+        label: Nguồn Báo điện tử tự động
+        fields:
+          - name: sourceUrl
+            type: string
+            label: Đường dẫn chuyên trang Báo Thanh Hóa
+          - name: autoUpdate
+            type: boolean
+            label: Tự động cập nhật
+          - name: updateIntervalMinutes
+            type: number
+            label: Chu kỳ cập nhật (phút)
       - name: display
         type: object
         label: Hiển thị
@@ -77,18 +90,18 @@ content:
             label: Dòng bản quyền
 
   - name: articles
-    label: Báo điện tử
+    label: Báo điện tử – Tin tự động
     type: file
     path: data/articles.json
     list: true
     fields:
       - name: title
         type: string
-        label: Tiêu đề bài báo
+        label: Tiêu đề bài báo (tự động lấy)
         required: true
       - name: url
         type: string
-        label: Link bài viết
+        label: Link bài viết gốc
         required: true
       - name: source
         type: string
@@ -98,10 +111,8 @@ content:
         type: string
         label: Ngày xuất bản
       - name: image
-        type: image
-        label: Ảnh thumbnail
-        options:
-          media: images
+        type: string
+        label: URL ảnh thumbnail từ Báo Thanh Hóa
       - name: visible
         type: boolean
         label: Hiển thị
@@ -112,7 +123,7 @@ content:
         default: false
       - name: order
         type: number
-        label: Thứ tự hiển thị
+        label: Thứ tự ưu tiên (số nhỏ lên trước)
         default: 100
 
   - name: social
