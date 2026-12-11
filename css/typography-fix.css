@@ -1,22 +1,55 @@
-/* One font across the landing page. Loaded after style.css to override legacy serif declarations. */
-:root { --th-font: "Poppins", Arial, Helvetica, sans-serif; }
-html, body, body * { font-family: var(--th-font) !important; }
-body .share-button, body .articles-more, body .view-all, body .section-nav a,
-body .archive-back, body .featured-read {
-  font-family: var(--th-font) !important;
-  font-size: 14px !important; font-weight: 800 !important;
-  font-style: normal !important; text-transform: uppercase !important;
+/* Typography system matched to the Yên Trường 2026 reference page.
+   UI/body: Be Vietnam Pro. Display headline: Noto Serif. */
+:root {
+  --th-font-body: "Be Vietnam Pro", system-ui, sans-serif;
+  --th-font-display: "Noto Serif", Georgia, serif;
+}
+html, body, body * {
+  font-family: var(--th-font-body) !important;
+}
+body {
+  font-family: var(--th-font-body) !important;
+  font-size: 16px;
+  line-height: 1.55;
+}
+body .hero-placeholder strong {
+  font-family: var(--th-font-display) !important;
+  font-weight: 700 !important;
+}
+body .share-button,
+body .share-menu a,
+body .share-menu button,
+body .section-nav a,
+body .featured-read,
+body .view-all,
+body .articles-more,
+body .archive-back {
+  font-family: var(--th-font-body) !important;
+  font-weight: 800 !important;
+  font-style: normal !important;
+  text-transform: uppercase !important;
   letter-spacing: 0 !important;
 }
-body h2.section-label, body h2.section-label span, body h2.section-heading,
+body h2.section-label,
+body h2.section-label span,
+body h2.section-heading,
 body .archive-title {
-  font-family: var(--th-font) !important; font-weight: 800 !important;
-  font-style: normal !important; text-transform: uppercase !important;
+  font-family: var(--th-font-body) !important;
+  font-weight: 800 !important;
+  font-style: normal !important;
+  text-transform: uppercase !important;
   letter-spacing: 0 !important;
 }
 body .article-kicker {
-  font-family: var(--th-font) !important; font-weight: 800 !important;
-  font-style: normal !important; text-transform: uppercase !important;
+  font-family: var(--th-font-body) !important;
+  font-weight: 800 !important;
+  font-style: normal !important;
+  text-transform: uppercase !important;
   letter-spacing: 1px !important;
 }
-body .hero-placeholder strong { font-family: var(--th-font) !important; font-weight: 800 !important; }
+body .featured-article .article-title,
+body .article-card .article-title,
+body .archive-item-title,
+body .social-title {
+  font-family: var(--th-font-body) !important;
+}
