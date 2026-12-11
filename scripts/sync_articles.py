@@ -135,10 +135,13 @@ def article_metadata(item):
         if date:
             try:
                 dt = datetime.fromisoformat(date.replace("Z", "+00:00"))
-                date = dt.strftime("%d/%m/%Y")
+                date = dt.strftime("%Y-%m-%d")
             except ValueError:
                 match = re.search(r"(\d{1,2}:\d{2}\s+\d{1,2}/\d{1,2}/\d{4}|\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2})", date)
                 date = match.group(1) if match else date
+                if re.match(r"\d{1,2}/\d{1,2}/\d{4}$", date):
+                    day, month, year = date.split("/")
+                    date = f"{year}-{int(month):02d}-{int(day):02d}"
         return {
             "title": title,
             "url": url,
@@ -173,16 +176,12 @@ def main():
             for key in ("visible", "pinned", "order"):
                 if key in old:
                     article[key] = old[key]
-            # Keep any editor-entered title/date/image override if present.
-            for key in ("title", "date", "image", "source"):
-                if old.get(key) and old.get(key) != "":
-                    article[key] = old[key]
             results.append(article)
     if not results:
         raise RuntimeError("No topic-tagged articles were verified. Keeping existing articles.json unchanged.")
     def date_key(item):
         raw = item.get("date", "")
-        for fmt in ("%d/%m/%Y", "%Y-%m-%d"):
+        for fmt in ("%Y-%m-%d", "%d/%m/%Y"):
             try:
                 return datetime.strptime(raw[:10], fmt).timestamp()
             except ValueError:
