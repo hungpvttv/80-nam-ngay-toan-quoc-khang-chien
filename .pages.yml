@@ -141,31 +141,42 @@ content:
         required: true
       - name: url
         type: string
-        label: Link video
+        label: Đường dẫn video gốc
+        description: Dán link YouTube, YouTube Shorts, Facebook Reel hoặc TikTok.
         required: true
       - name: type
         type: select
         label: Nền tảng
+        required: true
         options:
           values:
             - YouTube Video
             - YouTube Shorts
             - Facebook Reels
             - TikTok Video
+      - name: thumbnail
+        type: image
+        label: Ảnh đại diện video (không bắt buộc)
+        description: YouTube tự lấy ảnh xem trước nếu bỏ trống. Với Facebook và TikTok, nên tải ảnh đại diện lên.
+        options:
+          media: images
+      - name: description
+        type: text
+        label: Mô tả ngắn (không bắt buộc)
       - name: typeLabel
         type: string
-        label: Nhãn hiển thị (nếu cần)
+        label: Nhãn hiển thị tùy chỉnh (không bắt buộc)
       - name: visible
         type: boolean
-        label: Hiển thị
+        label: Hiển thị trên trang
         default: true
       - name: pinned
         type: boolean
-        label: Ghim lên đầu
+        label: Ghim ưu tiên
         default: false
       - name: order
         type: number
-        label: Thứ tự hiển thị
+        label: Thứ tự hiển thị (số nhỏ lên trước)
         default: 100
 
 actions:
