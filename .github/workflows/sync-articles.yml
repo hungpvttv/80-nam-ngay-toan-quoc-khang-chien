@@ -1,6 +1,11 @@
 name: Sync Báo Thanh Hóa topic articles
 
 on:
+  push:
+    paths:
+      - ".github/workflows/sync-articles.yml"
+      - "scripts/sync_articles.py"
+      - "data/site.json"
   workflow_dispatch:
   schedule:
     - cron: "*/30 * * * *"
