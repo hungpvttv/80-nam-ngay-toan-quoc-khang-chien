@@ -40,41 +40,21 @@
     "order": 100
   },
   {
-    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
-    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
     "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -90,6 +70,16 @@
     "order": 100
   },
   {
+    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
+    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Truyền hình trực tiếp Lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
     "url": "https://baothanhhoa.vn/truyen-hinh-truc-tiep-le-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312187.htm",
     "source": "Báo Thanh Hóa",
@@ -100,11 +90,11 @@
     "order": 100
   },
   {
-    "title": "Hướng dẫn người dân tham quan miễn phí Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/huong-dan-nguoi-dan-tham-quan-mien-phi-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312146.htm",
+    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-09",
-    "image": "https://baothanhhoa.vn/thumbnail/news/huong-dan-nguoi-w720t0-di2649d177d3155419t1820l1-juyk1.webp",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -120,6 +110,16 @@
     "order": 100
   },
   {
+    "title": "Hướng dẫn người dân tham quan miễn phí Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+    "url": "https://baothanhhoa.vn/huong-dan-nguoi-dan-tham-quan-mien-phi-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312146.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-09",
+    "image": "https://baothanhhoa.vn/thumbnail/news/huong-dan-nguoi-w720t0-di2649d177d3155419t1820l1-juyk1.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Hoàn thành 59 căn nhà cho con đẻ người nhiễm chất độc hóa học",
     "url": "https://baothanhhoa.vn/hoan-thanh-59-can-nha-cho-con-de-nguoi-nhiem-chat-doc-hoa-hoc-311945.htm",
     "source": "Báo Thanh Hóa",
@@ -130,21 +130,21 @@
     "order": 100
   },
   {
-    "title": "Tổng duyệt lần 2 Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/tong-duyet-lan-2-trien-lam-quoc-phong-quoc-te-viet-nam-2026-311918.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-08",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tong-duyet-lan--w720t0-di2649d177d2142710t1820l1-266d3093338t1243.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Viettel sẽ trình diễn 240 sản phẩm công nghệ tại Triển lãm Quốc phòng Quốc tế",
     "url": "https://baothanhhoa.vn/viettel-se-trinh-dien-240-san-pham-cong-nghe-tai-trien-lam-quoc-phong-quoc-te-311935.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-08",
     "image": "https://baothanhhoa.vn/thumbnail/news/viettel-se-trin-w720t0-di2649d177d2145557t1820l1-266d3093338t1241.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tổng duyệt lần 2 Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+    "url": "https://baothanhhoa.vn/tong-duyet-lan-2-trien-lam-quoc-phong-quoc-te-viet-nam-2026-311918.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-08",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tong-duyet-lan--w720t0-di2649d177d2142710t1820l1-266d3093338t1243.webp",
     "visible": true,
     "pinned": false,
     "order": 100
