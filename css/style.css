@@ -231,3 +231,7 @@ html,body,button,input,select,textarea,
  transform:translateX(-50%);
  background:var(--red);
 }
+
+
+/* Compact share dropdown typography */
+.share-menu a,.share-menu button{font-size:13px!important;line-height:1.35!important;padding:8px 10px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important}
