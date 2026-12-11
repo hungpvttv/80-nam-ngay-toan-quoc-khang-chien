@@ -55,3 +55,37 @@ html,body,button,input,select,textarea{font-family:var(--site-font)!important}
 h2.section-heading{font:800 clamp(25px,3vw,38px)/1.2 Arial,Helvetica,sans-serif!important;text-transform:uppercase!important;letter-spacing:0!important}
 h2.section-label span{font:800 clamp(22px,2.4vw,30px)/1.2 Arial,Helvetica,sans-serif!important;text-transform:uppercase!important;letter-spacing:0!important}
 .section-nav a,.share-button,.share-menu a,.share-menu button,.featured-read,.view-all,.articles-more,.archive-back{font-family:Arial,Helvetica,sans-serif!important;font-weight:800!important;text-transform:uppercase!important;font-style:normal!important;letter-spacing:0!important}
+
+
+/* FINAL TYPOGRAPHY FIX — one family, Vietnamese-capable Poppins. */
+:root{--site-font:"Poppins",Arial,Helvetica,sans-serif}
+html,body,button,input,select,textarea,
+.site-header,.site-header *,.hero,.hero *,
+.stats,.stats *,.content-section,.content-section *,
+.site-footer,.site-footer *, .archive-main,.archive-main *{
+  font-family:var(--site-font)!important;
+}
+.hero-placeholder strong{
+  font-family:var(--site-font)!important;
+  font-weight:800!important;
+  text-transform:uppercase!important;
+}
+.section-label span,.section-heading,.archive-title{
+  font-family:var(--site-font)!important;
+  font-weight:800!important;
+  text-transform:uppercase!important;
+  font-style:normal!important;
+  letter-spacing:0!important;
+}
+.share-button,.share-menu a,.share-menu button,.section-nav a,
+.featured-read,.view-all,.articles-more,.archive-back{
+  font-family:var(--site-font)!important;
+  font-weight:800!important;
+  text-transform:uppercase!important;
+  font-style:normal!important;
+  letter-spacing:0!important;
+}
+.featured-article .article-title,.article-card .article-title,
+.archive-item-title,.social-title{
+  font-family:var(--site-font)!important;
+}
