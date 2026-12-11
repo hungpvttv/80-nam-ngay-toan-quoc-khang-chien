@@ -75,7 +75,8 @@ content:
         fields:
           - name: socialInitialCount
             type: number
-            label: Số video hiển thị ban đầu
+            label: Số video hiển thị trên trang chủ
+            description: Khuyến nghị 6. Nút Xem thêm sẽ mở trang danh sách đầy đủ.
       - name: footer
         type: object
         label: Footer
