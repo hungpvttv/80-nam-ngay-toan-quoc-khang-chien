@@ -214,8 +214,8 @@ html,body,button,input,select,textarea,
  position:relative!important;
  isolation:isolate;
  box-sizing:border-box;
- max-width:1440px!important;
- width:100%!important;
+ max-width:1220px!important;
+ width:calc(100% - 32px)!important;
  margin:0 auto!important;
  background:transparent!important;
  border-radius:0!important;
