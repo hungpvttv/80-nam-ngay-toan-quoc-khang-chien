@@ -7,6 +7,11 @@ on:
       - "scripts/sync_articles.py"
       - "data/site.json"
   workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS action context (JSON)
+        required: false
+        type: string
   schedule:
     - cron: "*/30 * * * *"
 
