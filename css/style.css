@@ -209,10 +209,25 @@ html,body,button,input,select,textarea,
 }
 
 
-/* Full-bleed statistics strip, visually connected to the hero banner. */
+/* Full-bleed red background; keep the three statistic columns centered. */
 .stats{
- max-width:none!important;width:100vw!important;
- margin-left:calc(50% - 50vw)!important;
- margin-right:calc(50% - 50vw)!important;
+ position:relative!important;
+ isolation:isolate;
+ box-sizing:border-box;
+ max-width:1440px!important;
+ width:100%!important;
+ margin:0 auto!important;
+ background:transparent!important;
  border-radius:0!important;
+}
+.stats::before{
+ content:"";
+ position:absolute;
+ z-index:-1;
+ top:0;
+ bottom:0;
+ left:50%;
+ width:100vw;
+ transform:translateX(-50%);
+ background:var(--red);
 }
