@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#a80f20">
+<link rel="preload" as="image" href="assets/hero-image-pc.jpg" fetchpriority="high">
 <title>80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa</title>
 <meta name="description" content="Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, tổng hợp bài viết, video và tư liệu do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.">
 <meta property="og:type" content="website">
@@ -44,8 +45,8 @@
 <main id="main">
   <div class="hero" id="hero"><div id="top" aria-hidden="true"></div>
     <picture>
-      <source id="heroMobileSource" media="(max-width: 767px)">
-      <img id="heroDesktopImage" src="assets/banners/hero-desktop.webp" alt="Banner kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 19/12/1946 – 19/12/2026" onerror="this.style.display='none'">
+      <source id="heroMobileSource" srcset="assets/hero-image-mobile.jpg" media="(max-width: 767px)">
+      <img id="heroDesktopImage" src="assets/hero-image-pc.jpg" fetchpriority="high" loading="eager" decoding="async" alt="Banner kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 19/12/1946 – 19/12/2026" onerror="this.style.display='none'">
     </picture>
     <div class="hero-placeholder">
       <span>VỊ TRÍ BANNER SỰ KIỆN</span>
