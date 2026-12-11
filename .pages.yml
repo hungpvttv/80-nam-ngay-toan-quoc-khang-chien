@@ -98,21 +98,26 @@ content:
       - name: title
         type: string
         label: Tiêu đề bài báo (tự động lấy)
+        readonly: true
         required: true
       - name: url
         type: string
         label: Link bài viết gốc
+        readonly: true
         required: true
       - name: source
         type: string
         label: Nguồn
+        readonly: true
         default: Báo Thanh Hóa
       - name: date
-        type: string
+        type: date
         label: Ngày xuất bản
+        readonly: true
       - name: image
         type: string
         label: URL ảnh thumbnail từ Báo Thanh Hóa
+        readonly: true
       - name: visible
         type: boolean
         label: Hiển thị
@@ -164,6 +169,16 @@ content:
         type: number
         label: Thứ tự hiển thị
         default: 100
+
+actions:
+  - name: sync_articles
+    label: Cập nhật bài báo ngay
+    workflow: sync-articles.yml
+    scope: sidebar
+    confirm:
+      title: Đồng bộ bài báo từ Báo Thanh Hóa?
+      message: Hệ thống sẽ truy cập chuyên trang và cập nhật các bài viết mới. Các thiết lập ẩn, ghim và thứ tự biên tập sẽ được giữ lại.
+      button: Bắt đầu cập nhật
 
 settings:
   content:
