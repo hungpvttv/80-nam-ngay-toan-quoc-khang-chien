@@ -53,3 +53,19 @@ body .archive-item-title,
 body .social-title {
   font-family: var(--th-font-body) !important;
 }
+
+
+/* Keep both homepage section labels typographically identical. */
+body main#main h2.section-label,
+body main#main h2.section-label span{
+ font-family:"Be Vietnam Pro",Arial, sans-serif!important;
+ font-size:clamp(22px,2.4vw,30px)!important;
+ font-weight:800!important;
+ font-style:normal!important;
+ line-height:1.25!important;
+ letter-spacing:0!important;
+ text-transform:uppercase!important;
+}
+body main#main #mang-xa-hoi h2.section-label span{
+ font-family:"Be Vietnam Pro",Arial,sans-serif!important;
+}
