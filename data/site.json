@@ -1,16 +1,23 @@
 {
-  "header":{"showNavigation":false},
-  "seo":{
-    "title":"80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa",
-    "description":"Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, tổng hợp bài viết, video và tư liệu do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
-    "ogTitle":"80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa",
-    "ogDescription":"Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến.",
-    "ogImage":"assets/banners/hero-desktop.webp",
-    "canonicalUrl":""
+  "header": {
+    "logo": "assets/logo/logo-thanh-hoa.png",
+    "showNavigation": false
   },
-  "display":{"socialInitialCount":8},
-  "footer":{
-    "description":"Chuyên trang do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
-    "copyright":"© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa."
+  "hero": {
+    "desktopBanner": "assets/banners/hero-desktop.webp",
+    "mobileBanner": "assets/banners/hero-mobile.webp"
+  },
+  "seo": {
+    "title": "80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa",
+    "description": "Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, tổng hợp bài viết, video và tư liệu do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
+    "ogImage": "assets/banners/hero-desktop.webp",
+    "canonicalUrl": ""
+  },
+  "display": {
+    "socialInitialCount": 8
+  },
+  "footer": {
+    "description": "Chuyên trang do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
+    "copyright": "© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa."
   }
 }
