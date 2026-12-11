@@ -40,5 +40,6 @@ jobs:
             echo "No article changes."
           else
             git commit -m "Sync articles from Báo Thanh Hóa topic"
+            git pull --rebase origin main
             git push
           fi
