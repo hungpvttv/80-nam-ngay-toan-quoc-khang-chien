@@ -49,3 +49,9 @@ html,body,button,input,select,textarea{font-family:var(--site-font)!important}
 .section-label span,.section-heading,.archive-title{font-family:var(--site-font)!important;font-weight:800;text-transform:uppercase;letter-spacing:0}
 .share-button,.share-menu a,.share-menu button,.section-nav a,.featured-read,.view-all,.articles-more,.archive-back{font-family:var(--site-font)!important;font-weight:800;text-transform:uppercase;letter-spacing:.25px}
 .archive-item-title,.featured-article .article-title,.article-card .article-title,.social-title{font-family:var(--site-font)!important}
+
+
+/* Hard override for section headings and navigation/action controls. */
+h2.section-heading{font:800 clamp(25px,3vw,38px)/1.2 Arial,Helvetica,sans-serif!important;text-transform:uppercase!important;letter-spacing:0!important}
+h2.section-label span{font:800 clamp(22px,2.4vw,30px)/1.2 Arial,Helvetica,sans-serif!important;text-transform:uppercase!important;letter-spacing:0!important}
+.section-nav a,.share-button,.share-menu a,.share-menu button,.featured-read,.view-all,.articles-more,.archive-back{font-family:Arial,Helvetica,sans-serif!important;font-weight:800!important;text-transform:uppercase!important;font-style:normal!important;letter-spacing:0!important}
