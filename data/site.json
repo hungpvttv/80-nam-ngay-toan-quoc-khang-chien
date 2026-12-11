@@ -4,14 +4,18 @@
     "showNavigation": false
   },
   "hero": {
-    "desktopBanner": "assets/banners/hero-desktop.webp",
+    "desktopBanner": "assets/hero-image-pc.jpg",
     "mobileBanner": ""
   },
   "seo": {
     "title": "80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa",
-    "description": "Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, tổng hợp bài viết, video và tư liệu do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
+    "description": "Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026), tổng hợp bài viết, video và tư liệu do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
     "ogImage": "assets/banners/hero-desktop.webp",
     "canonicalUrl": ""
+  },
+  "articles": {
+    "sourceUrl": "https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68",
+    "autoUpdate": true
   },
   "display": {
     "socialInitialCount": 8
@@ -19,9 +23,5 @@
   "footer": {
     "description": "Chuyên trang do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
     "copyright": "© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa."
-  },
-  "articles": {
-    "sourceUrl": "https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68",
-    "autoUpdate": true
   }
 }
