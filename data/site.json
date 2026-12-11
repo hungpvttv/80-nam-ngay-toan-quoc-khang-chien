@@ -19,5 +19,10 @@
   "footer": {
     "description": "Chuyên trang do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.",
     "copyright": "© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa."
+  },
+  "articles": {
+    "sourceUrl": "https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68",
+    "autoUpdate": true,
+    "updateIntervalMinutes": 30
   }
 }
