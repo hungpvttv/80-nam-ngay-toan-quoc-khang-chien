@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://hungpvttv.github.io/80-nam-ngay-toan-quoc-khang-chien/sitemap.xml
