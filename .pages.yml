@@ -154,15 +154,6 @@ content:
             - YouTube Shorts
             - Facebook Reels
             - TikTok Video
-      - name: thumbnail
-        type: image
-        label: Ảnh đại diện video (không bắt buộc)
-        description: YouTube tự lấy ảnh xem trước nếu bỏ trống. Với Facebook và TikTok, nên tải ảnh đại diện lên.
-        options:
-          media: images
-      - name: description
-        type: text
-        label: Mô tả ngắn (không bắt buộc)
       - name: typeLabel
         type: string
         label: Nhãn hiển thị tùy chỉnh (không bắt buộc)
