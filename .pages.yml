@@ -68,9 +68,7 @@ content:
           - name: autoUpdate
             type: boolean
             label: Tự động cập nhật
-          - name: updateIntervalMinutes
-            type: number
-            label: Chu kỳ cập nhật (phút)
+            description: Tắt để dừng đồng bộ định kỳ; nút Cập nhật bài báo ngay vẫn chạy khi cần.
       - name: display
         type: object
         label: Hiển thị
