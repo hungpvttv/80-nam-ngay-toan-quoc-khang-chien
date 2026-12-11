@@ -18,7 +18,7 @@ Landing page chuyên đề của Báo và Phát thanh, Truyền hình Thanh Hóa
 
 Nguồn: https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68
 
-GitHub Actions kiểm tra chuyên trang định kỳ 30 phút/lần. Hệ thống chỉ lấy metadata phục vụ danh sách liên kết gồm tiêu đề, URL bài gốc, ngày xuất bản và ảnh thumbnail; không sao chép nội dung bài báo.
+GitHub Actions kiểm tra chuyên trang định kỳ 5 phút/lần (theo lịch cron `*/5 * * * *`). GitHub có thể khởi chạy tác vụ muộn hơn lịch dự kiến khi hệ thống quá tải; đây là chu kỳ kiểm tra, không phải cam kết bài mới sẽ xuất hiện chính xác sau 5 phút. Hệ thống chỉ lấy metadata phục vụ danh sách liên kết gồm tiêu đề, URL bài gốc, ngày xuất bản và ảnh thumbnail; không sao chép nội dung bài báo.
 
 Trong Pages CMS:
 - Mục **Cấu hình trang → Nguồn Báo điện tử tự động**: thay đổi URL nguồn hoặc tắt/bật đồng bộ định kỳ.
