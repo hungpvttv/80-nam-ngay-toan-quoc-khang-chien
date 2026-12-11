@@ -6,27 +6,40 @@ Landing page chuyên đề của Báo và Phát thanh, Truyền hình Thanh Hóa
 
 - `index.html`: trang chủ, metadata SEO và Open Graph.
 - `css/style.css`: giao diện Desktop và Mobile.
-- `js/main.js`: hiển thị dữ liệu, thống kê và chức năng chia sẻ.
-- `data/site.json`: cấu hình SEO, điều hướng, số lượng hiển thị và Footer.
-- `data/articles.json`: danh sách bài báo.
-- `data/social.json`: danh sách Facebook Reels, YouTube Video/Shorts và TikTok.
-- `assets/logo/`: logo chính thức.
-- `assets/banners/`: banner Desktop và Mobile.
+- `js/main.js`: hiển thị dữ liệu, thống kê, sắp xếp bài và chức năng chia sẻ.
+- `data/site.json`: cấu hình logo, banner, SEO, nguồn bài báo, điều hướng và Footer.
+- `data/articles.json`: danh sách bài báo được đồng bộ tự động từ chuyên trang.
+- `data/social.json`: danh sách link Facebook Reels, YouTube Video/Shorts và TikTok do biên tập viên nhập.
+- `scripts/sync_articles.py`: thu thập metadata bài viết từ chuyên trang Báo Thanh Hóa.
+- `.github/workflows/sync-articles.yml`: lịch đồng bộ định kỳ và workflow cập nhật thủ công.
+- `.pages.yml`: cấu hình quản trị Pages CMS.
 
-## Cập nhật nội dung
+## Đồng bộ Báo điện tử
 
-Dữ liệu bài báo và mạng xã hội hiện được quản lý trong hai tệp JSON. Mỗi mục hỗ trợ tiêu đề, URL, trạng thái hiển thị, ghim và thứ tự. Giao diện Pages CMS sẽ được cấu hình ở bước tiếp theo để người quản trị không phải sửa JSON thủ công.
+Nguồn: https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68
+
+GitHub Actions kiểm tra chuyên trang định kỳ 30 phút/lần. Hệ thống chỉ lấy metadata phục vụ danh sách liên kết gồm tiêu đề, URL bài gốc, ngày xuất bản và ảnh thumbnail; không sao chép nội dung bài báo.
+
+Trong Pages CMS:
+- Mục **Cấu hình trang → Nguồn Báo điện tử tự động**: thay đổi URL nguồn hoặc tắt/bật đồng bộ định kỳ.
+- Nút **Cập nhật bài báo ngay**: yêu cầu hệ thống đồng bộ ngay.
+- Mục **Báo điện tử – Tin tự động**: điều chỉnh Hiển thị, Ghim lên đầu và Thứ tự ưu tiên. Metadata lấy từ nguồn được khóa chỉ đọc.
+- Các thiết lập biên tập (ẩn/hiện, ghim, thứ tự) được giữ lại qua các lần đồng bộ.
+
+Bài ghim được ưu tiên trước; sau đó sắp xếp theo thứ tự ưu tiên và ngày xuất bản mới nhất. Bài đầu tiên được trình bày ở dạng card nổi bật.
+
+## Mạng xã hội
+
+Biên tập viên thêm thủ công đường dẫn video trong Pages CMS. Hỗ trợ YouTube Video, YouTube Shorts, Facebook Reels và TikTok Video. Mỗi mục có thể ẩn/hiện, ghim và sắp xếp.
 
 ## Triển khai GitHub Pages
 
 Vào **Settings → Pages**, chọn **Deploy from a branch**, nhánh `main`, thư mục `/(root)`.
 
-## Tài nguyên đang chờ
+## Tài nguyên thiết kế
 
-Đặt các tệp thiết kế chính thức vào đúng đường dẫn:
-
-- `assets/logo/logo-thanh-hoa.png`
-- `assets/banners/hero-desktop.webp`
-- `assets/banners/hero-mobile.webp`
+- Logo chính thức: đường dẫn được cấu hình trong `data/site.json`.
+- Banner Desktop: `assets/banners/hero-desktop.webp`.
+- Banner Mobile: `assets/banners/hero-mobile.webp`.
 
 Không thay đổi nội dung, ngôi sao trên quốc kỳ hoặc hình tượng trong banner gốc.
