@@ -158,7 +158,12 @@ def article_metadata(item):
 
 def main():
     site = read_json(SITE_FILE, {})
-    source = (site.get("articles") or {}).get("sourceUrl") or DEFAULT_TOPIC
+    article_config = site.get("articles") or {}
+    event_name = os.getenv("GITHUB_EVENT_NAME", "")
+    if article_config.get("autoUpdate", True) is False and event_name != "workflow_dispatch":
+        print("Automatic topic sync is disabled in CMS; scheduled sync skipped.")
+        return
+    source = article_config.get("sourceUrl") or DEFAULT_TOPIC
     topic_url = source if source.startswith("https://baothanhhoa.vn/topic/") else DEFAULT_TOPIC
     print(f"Fetching topic: {topic_url}")
     candidates = fetch_listing(topic_url)
