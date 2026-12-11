@@ -20,21 +20,6 @@ function renderArticles(items){
  $("#articlesList").innerHTML=a.length?article(a[0],true)+'<div class="article-list">'+a.slice(1,6).map(x=>article(x)).join("")+(a.length>6?'<a class="articles-more" href="bai-viet.html">XEM THÊM BÀI VIẾT <span aria-hidden="true">→</span></a>':"")+'</div>':'<p class="empty-state">Nội dung bài báo sẽ được cập nhật tại đây.</p>';
  $("#articlesList").querySelectorAll("img.article-thumb").forEach(img=>img.addEventListener("error",()=>{const fallback=document.createElement("span");fallback.className="article-thumb article-thumb-empty";fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Ảnh đại diện đang cập nhật");img.replaceWith(fallback)},{once:true}));
 }
-function youtubeId(value){
- try{
-  const u=new URL(value);
-  const host=u.hostname.replace(/^www\./,"").toLowerCase();
-  if(host==="youtu.be")return u.pathname.split("/").filter(Boolean)[0]||"";
-  if(!["youtube.com","m.youtube.com","youtube-nocookie.com"].includes(host))return"";
-  return u.searchParams.get("v")||u.pathname.match(/\/(?:shorts|embed|live)\/([^/?]+)/)?.[1]||"";
- }catch{return""}
-}
-function socialThumbnail(item){
- const uploaded=validUrl(item.thumbnail||"");
- if(uploaded)return uploaded;
- const id=youtubeId(item.url||"");
- return id?"https://i.ytimg.com/vi/"+encodeURIComponent(id)+"/hqdefault.jpg":"";
-}
 function renderSocial(items,limit=8){
  const a=items.filter(x=>x.visible!==false&&validUrl(x.url)).sort((x,y)=>Number(y.pinned===true)-Number(x.pinned===true)||(x.order??999)-(y.order??999));
  $("#socialCount").textContent=a.length;
@@ -42,13 +27,11 @@ function renderSocial(items,limit=8){
  const draw=()=>{
   $("#socialList").innerHTML=a.slice(0,expanded?a.length:limit).map(x=>{
    const [c,g]=platform(x.platform||x.type);
-   const thumb=socialThumbnail(x);
-   const media=thumb?'<span class="social-media"><img src="'+esc(thumb)+'" alt="" loading="lazy"><span class="social-play" aria-hidden="true">▶</span><span class="social-platform-badge '+c+'">'+esc(x.typeLabel||x.type||c)+'</span></span>':'<span class="social-media social-media-empty"><span class="social-fallback-icon '+c+'">'+g+'</span><span class="social-play" aria-hidden="true">▶</span><span class="social-platform-badge '+c+'">'+esc(x.typeLabel||x.type||c)+'</span></span>';
-   return'<a class="social-item" href="'+validUrl(x.url)+'" target="_blank" rel="noopener noreferrer">'+media+'<span class="social-copy"><span class="social-title">'+esc(x.title||"Video")+'</span>'+(x.description?'<span class="social-description">'+esc(x.description)+'</span>':"")+'</span></a>';
+   const label=x.typeLabel||x.type||"Video";
+   return '<a class="social-item" href="'+validUrl(x.url)+'" target="_blank" rel="noopener noreferrer"><span class="social-icon '+c+'" aria-hidden="true">'+g+'</span><span class="social-copy"><span class="social-title">'+esc(x.title||"Video")+'</span><span class="social-platform">'+esc(label)+'</span></span><span class="play-button" aria-hidden="true">▶</span></a>';
   }).join("")||'<p class="empty-state">Chưa có video. Hãy thêm video trong CMS → Mạng xã hội.</p>';
   $("#viewAllSocial").hidden=a.length<=limit;
   $("#viewAllSocial").textContent=expanded?"THU GỌN ↑":"XEM TẤT CẢ VIDEO →";
-  $("#socialList").querySelectorAll(".social-media img").forEach(img=>img.addEventListener("error",()=>img.closest(".social-media")?.classList.add("social-media-empty-image"),{once:true}));
  };
  $("#viewAllSocial").onclick=()=>{expanded=!expanded;draw()};
  draw();
