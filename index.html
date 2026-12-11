@@ -1,18 +1,74 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#a80f20">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#a80f20">
 <title>80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa</title>
 <meta name="description" content="Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, tổng hợp bài viết, video và tư liệu do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.">
-<meta property="og:type" content="website"><meta property="og:locale" content="vi_VN"><meta property="og:title" content="80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa"><meta property="og:description" content="Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến."><meta property="og:image" content="assets/banners/hero-desktop.webp"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="landing.css"><script src="main.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="80 năm Ngày Toàn quốc kháng chiến (1946–2026) | Báo Thanh Hóa">
+<meta property="og:description" content="Chuyên trang kỷ niệm 80 năm Ngày Toàn quốc kháng chiến.">
+<meta property="og:image" content="assets/banners/hero-desktop.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
-<header class="site-header"><div class="header-main"><a class="brand" href="#top" aria-label="Trang chủ"><img src="assets/logo/logo-thanh-hoa.png" alt="Báo và Phát thanh, Truyền hình Thanh Hóa" onerror="this.style.display='none'"></a><div class="share-wrap"><button class="share-button" id="shareButton" aria-expanded="false">↗ Chia sẻ</button><div class="share-menu" id="shareMenu" hidden><a id="shareFacebook" href="#" target="_blank" rel="noopener">Facebook</a><button id="shareZalo" type="button">Zalo</button><button id="copyLink" type="button">Sao chép link</button></div></div></div><nav class="section-nav" id="sectionNav" aria-label="Điều hướng" hidden><a href="#bao-dien-tu">Báo điện tử</a><a href="#mang-xa-hoi">Mạng xã hội</a></nav></header>
-<main id="main"><div class="hero" id="top" aria-label="80 năm Ngày Toàn quốc kháng chiến"><picture><source media="(max-width:767px)" srcset="assets/banners/hero-mobile.webp"><img src="assets/banners/hero-desktop.webp" alt="Banner kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 19/12/1946 – 19/12/2026" onerror="this.style.display='none'"></picture><div class="hero-placeholder"><span>VỊ TRÍ BANNER SỰ KIỆN</span><strong>80 năm Ngày Toàn quốc kháng chiến</strong><small>19/12/1946 – 19/12/2026</small><small>Banner Desktop và Mobile chính thức sẽ được bổ sung sau.</small></div></div>
-<section class="stats" aria-label="Thống kê nội dung"><div class="stat"><strong id="articleCount">0</strong><span>Bài báo</span></div><div class="stat"><strong id="socialCount">0</strong><span>Mạng xã hội</span></div><div class="stat"><strong id="totalCount">0</strong><span>Tác phẩm</span></div></section>
-<section class="content-section" id="bao-dien-tu"><h2 class="section-label"><span>BÁO ĐIỆN TỬ</span></h2><div id="articlesList" class="articles-layout"><p class="empty-state">Đang tải nội dung...</p></div></section>
-<section class="content-section social-section" id="mang-xa-hoi"><h2 class="section-heading">Mạng xã hội</h2><div id="socialList" class="social-list"><p class="empty-state">Đang tải nội dung...</p></div><button class="view-all" id="viewAllSocial" type="button" hidden>XEM TẤT CẢ →</button></section></main>
-<footer class="site-footer"><img src="assets/logo/logo-thanh-hoa.png" alt="Báo và Phát thanh, Truyền hình Thanh Hóa" onerror="this.style.display='none'"><p id="footerText">Chuyên trang do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.</p><small id="footerCopyright">© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa.</small></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>
-</body></html>
+<header class="site-header">
+  <div class="header-main">
+    <a class="brand" href="#top" aria-label="Trang chủ">
+      <img src="assets/logo/logo-thanh-hoa.png" alt="Báo và Phát thanh, Truyền hình Thanh Hóa" onerror="this.style.display='none'">
+    </a>
+    <div class="share-wrap">
+      <button class="share-button" id="shareButton" aria-expanded="false" aria-controls="shareMenu">↗ Chia sẻ</button>
+      <div class="share-menu" id="shareMenu" hidden>
+        <a id="shareFacebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <button id="shareZalo" type="button">Zalo</button>
+        <button id="copyLink" type="button">Sao chép link</button>
+      </div>
+    </div>
+  </div>
+  <nav class="section-nav" id="sectionNav" aria-label="Điều hướng" hidden>
+    <a href="#bao-dien-tu">Báo điện tử</a>
+    <a href="#mang-xa-hoi">Mạng xã hội</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="hero" id="top" aria-label="80 năm Ngày Toàn quốc kháng chiến">
+    <picture>
+      <source media="(max-width: 767px)" srcset="assets/banners/hero-mobile.webp">
+      <img src="assets/banners/hero-desktop.webp" alt="Banner kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 19/12/1946 – 19/12/2026" onerror="this.style.display='none'">
+    </picture>
+    <div class="hero-placeholder">
+      <span>VỊ TRÍ BANNER SỰ KIỆN</span>
+      <strong>80 năm Ngày Toàn quốc kháng chiến</strong>
+      <small>19/12/1946 – 19/12/2026</small>
+      <small>Banner chính thức sẽ được bổ sung sau.</small>
+    </div>
+  </div>
+  <section class="stats" aria-label="Thống kê nội dung">
+    <div class="stat"><strong id="articleCount">0</strong><span>Bài báo</span></div>
+    <div class="stat"><strong id="socialCount">0</strong><span>Video</span></div>
+    <div class="stat"><strong id="totalCount">0</strong><span>Tác phẩm</span></div>
+  </section>
+  <section class="content-section" id="bao-dien-tu">
+    <h2 class="section-label"><span>BÁO ĐIỆN TỬ</span></h2>
+    <div id="articlesList" class="articles-layout"><p class="empty-state">Đang tải nội dung...</p></div>
+  </section>
+  <section class="content-section social-section" id="mang-xa-hoi">
+    <h2 class="section-heading">Mạng xã hội</h2>
+    <div id="socialList" class="social-list"><p class="empty-state">Đang tải nội dung...</p></div>
+    <button class="view-all" id="viewAllSocial" type="button" hidden>XEM TẤT CẢ →</button>
+  </section>
+</main>
+<footer class="site-footer">
+  <img src="assets/logo/logo-thanh-hoa.png" alt="Báo và Phát thanh, Truyền hình Thanh Hóa" onerror="this.style.display='none'">
+  <p id="footerText">Chuyên trang do Báo và Phát thanh, Truyền hình Thanh Hóa thực hiện.</p>
+  <small id="footerCopyright">© 2026 · Bản quyền thuộc Báo và Phát thanh, Truyền hình Thanh Hóa.</small>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
