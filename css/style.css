@@ -109,3 +109,59 @@ html,body,button,input,select,textarea,
 .social-description{display:block;margin-top:6px;color:var(--muted);font-size:13px;line-height:1.5}
 @media(max-width:1000px){.social-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767px){.social-list{grid-template-columns:1fr;gap:14px}.social-item{padding-bottom:13px}.social-title{font-size:16px}.social-copy{padding:11px 13px 0}.social-platform-badge{font-size:10px}}
+
+
+/* Agreed social section: compact two-column list, not thumbnail cards. */
+#socialList.social-list{
+ display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:0 28px!important;
+ border-top:1px solid var(--line)!important;
+}
+#socialList .social-item{
+ position:relative!important;
+ display:flex!important;
+ min-width:0!important;
+ min-height:88px!important;
+ flex-direction:row!important;
+ align-items:center!important;
+ gap:16px!important;
+ padding:14px 4px!important;
+ overflow:visible!important;
+ border:0!important;
+ border-bottom:1px solid var(--line)!important;
+ border-radius:0!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ text-decoration:none!important;
+ transform:none!important;
+}
+#socialList .social-item:hover{background:#ffffff75!important;box-shadow:none!important}
+#socialList .social-icon{
+ width:48px!important;height:48px!important;flex:0 0 48px!important;
+ display:grid!important;place-items:center!important;
+ border-radius:50%!important;color:#fff!important;
+ font-size:21px!important;font-weight:800!important;
+}
+#socialList .social-icon.youtube{background:#c8102e!important}
+#socialList .social-icon.facebook{background:#2463c9!important}
+#socialList .social-icon.tiktok{background:#171717!important}
+#socialList .social-copy{display:block!important;flex:1!important;min-width:0!important;padding:0!important}
+#socialList .social-title{display:-webkit-box!important;overflow:hidden!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;font-size:16px!important;font-weight:700!important;line-height:1.45!important}
+#socialList .social-platform{display:block!important;margin-top:5px!important;color:var(--muted)!important;font-size:13px!important}
+#socialList .play-button{
+ width:38px!important;height:38px!important;flex:0 0 38px!important;
+ display:grid!important;place-items:center!important;
+ border-radius:50%!important;background:var(--red)!important;
+ color:#fff!important;font-size:16px!important;padding-left:2px!important;
+}
+#socialList .social-item:hover .play-button{transform:scale(1.06)!important}
+#viewAllSocial{display:block;width:100%;margin-top:18px}
+@media(max-width:767px){
+ #socialList.social-list{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+ #socialList .social-item{min-height:78px!important;gap:13px!important;padding:12px 2px!important}
+ #socialList .social-icon{width:44px!important;height:44px!important;flex-basis:44px!important}
+ #socialList .social-title{font-size:15px!important}
+ #socialList .social-platform{font-size:12px!important}
+ #socialList .play-button{width:36px!important;height:36px!important;flex-basis:36px!important}
+}
