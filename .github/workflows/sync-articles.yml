@@ -10,7 +10,7 @@ on:
     inputs:
       payload:
         description: Pages CMS action context (JSON)
-        required: false
+        required: true
         type: string
   schedule:
     - cron: "*/30 * * * *"
