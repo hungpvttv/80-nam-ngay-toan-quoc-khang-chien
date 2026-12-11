@@ -207,3 +207,12 @@ html,body,button,input,select,textarea,
  #socialArchiveList .social-platform{font-size:12px}
  #socialArchiveList .play-button{width:36px;height:36px;flex-basis:36px}
 }
+
+
+/* Full-bleed statistics strip, visually connected to the hero banner. */
+.stats{
+ max-width:none!important;width:100vw!important;
+ margin-left:calc(50% - 50vw)!important;
+ margin-right:calc(50% - 50vw)!important;
+ border-radius:0!important;
+}
