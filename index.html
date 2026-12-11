@@ -20,7 +20,7 @@
 <header class="site-header">
   <div class="header-main">
     <a class="brand" href="#top" aria-label="Trang chủ">
-      <img src="assets/logo/logo-thanh-hoa.png" alt="Báo và Phát thanh, Truyền hình Thanh Hóa" onerror="this.style.display='none'">
+      <img src="assets/logo/logo-thanh-hoa.png" data-site-logo alt="Báo và Phát thanh, Truyền hình Thanh Hóa" onerror="this.style.display='none'">
     </a>
     <div class="share-wrap">
       <button class="share-button" id="shareButton" aria-expanded="false" aria-controls="shareMenu">↗ Chia sẻ</button>
@@ -37,10 +37,10 @@
   </nav>
 </header>
 <main id="main">
-  <div class="hero" id="top" aria-label="80 năm Ngày Toàn quốc kháng chiến">
+  <div class="hero" id="hero"><div id="top" aria-hidden="true"></div>
     <picture>
-      <source media="(max-width: 767px)" srcset="assets/banners/hero-mobile.webp">
-      <img src="assets/banners/hero-desktop.webp" alt="Banner kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 19/12/1946 – 19/12/2026" onerror="this.style.display='none'">
+      <source id="heroMobileSource" media="(max-width: 767px)" srcset="assets/banners/hero-mobile.webp">
+      <img id="heroDesktopImage" src="assets/banners/hero-desktop.webp" alt="Banner kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, 19/12/1946 – 19/12/2026" onerror="this.style.display='none'">
     </picture>
     <div class="hero-placeholder">
       <span>VỊ TRÍ BANNER SỰ KIỆN</span>
@@ -48,7 +48,7 @@
       <small>19/12/1946 – 19/12/2026</small>
       <small>Banner chính thức sẽ được bổ sung sau.</small>
     </div>
-  </div>
+  </div></div>
   <section class="stats" aria-label="Thống kê nội dung">
     <div class="stat"><strong id="articleCount">0</strong><span>Bài báo</span></div>
     <div class="stat"><strong id="socialCount">0</strong><span>Video</span></div>
