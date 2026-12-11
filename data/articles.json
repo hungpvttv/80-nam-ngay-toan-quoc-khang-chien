@@ -30,16 +30,6 @@
     "order": 100
   },
   {
-    "title": "Mở chuyên mục 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/mo-chuyen-muc-80-nam-ngay-toan-quoc-khang-chien-312211.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/mo-chuyen-muc-8-w1200t0-di2649d197d4094501t11250l1-80nam-toan-quoc6.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
     "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
     "source": "Báo Thanh Hóa",
@@ -50,11 +40,11 @@
     "order": 100
   },
   {
-    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
+    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
+    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -70,11 +60,21 @@
     "order": 100
   },
   {
-    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
-    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
+    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Mở chuyên mục 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/mo-chuyen-muc-80-nam-ngay-toan-quoc-khang-chien-312211.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/mo-chuyen-muc-8-w1200t0-di2649d197d4094501t11250l1-80nam-toan-quoc6.webp",
     "visible": true,
     "pinned": false,
     "order": 100
