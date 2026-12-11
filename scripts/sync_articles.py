@@ -6,6 +6,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
+# Scheduled topic feed synchronizer; metadata is sourced from the official topic pages.
 import requests
 from bs4 import BeautifulSoup
 
