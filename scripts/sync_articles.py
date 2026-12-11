@@ -118,7 +118,10 @@ def article_metadata(item):
             urlparse(urljoin(url, a.get("href", ""))).path.rstrip("/") == TOPIC_PATH
             for a in soup.select("a[href]")
         ) or TOPIC_PATH in response.text
-        if not topic_present:
+        # Video entries can be listed directly in the official topic feed
+        # without carrying the topic backlink on their own video detail page.
+        is_topic_video = urlparse(url).path.startswith("/video/")
+        if not topic_present and not is_topic_video:
             return None
         def meta(*selectors):
             for selector in selectors:
