@@ -8,10 +8,11 @@ function article(a,featured=false){
  const im=validUrl(a.image);
  const title=esc(a.title||"Bài viết Báo Thanh Hóa");
  const meta=esc(a.source||"Báo Thanh Hóa")+(a.date?" · "+esc(formatDate(a.date)):"");
- const image=im?'<img class="article-thumb" src="'+im+'" alt="" loading="lazy">':'<span class="article-thumb article-thumb-empty" aria-hidden="true"></span>';
- return featured
-  ?'<a class="featured-article" href="'+u+'" target="_blank" rel="noopener noreferrer">'+image+'<span class="featured-copy"><span class="article-kicker">TIN NỔI BẬT</span><span class="article-title">'+title+'</span><span class="article-meta">'+meta+'</span><span class="featured-read">ĐỌC BÀI VIẾT <span aria-hidden="true">→</span></span></span></a>'
-  :'<a class="article-card" href="'+u+'" target="_blank" rel="noopener noreferrer">'+image+'<span class="article-copy"><span class="article-title">'+title+'</span><span class="article-meta">'+meta+'</span></span></a>';
+ if(featured){
+  const image=im?'<img class="article-thumb" src="'+im+'" alt="" loading="lazy">':'<span class="article-thumb article-thumb-empty" aria-hidden="true"></span>';
+  return '<a class="featured-article" href="'+u+'" target="_blank" rel="noopener noreferrer">'+image+'<span class="featured-copy"><span class="article-kicker">MỚI NHẤT</span><span class="article-title">'+title+'</span><span class="article-meta">'+meta+'</span></span></a>';
+ }
+ return '<a class="article-card" href="'+u+'" target="_blank" rel="noopener noreferrer"><span class="article-copy"><span class="article-title">'+title+'</span><span class="article-meta">'+meta+'</span></span><span class="article-arrow" aria-hidden="true">›</span></a>';
 }
 function renderArticles(items){
  const a=items.filter(x=>x.visible!==false&&validUrl(x.url)).sort((x,y)=>Number(y.pinned===true)-Number(x.pinned===true)||(x.order??100)-(y.order??100)||((Date.parse(y.date||"")||0)-(Date.parse(x.date||"")||0)));
