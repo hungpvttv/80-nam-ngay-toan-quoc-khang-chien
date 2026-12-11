@@ -165,3 +165,45 @@ html,body,button,input,select,textarea,
  #socialList .social-platform{font-size:12px!important}
  #socialList .play-button{width:36px!important;height:36px!important;flex-basis:36px!important}
 }
+
+
+/* Social section heading matches the red-and-yellow Electronic Newspaper label. */
+#main #mang-xa-hoi>.section-label{margin:0 0 22px!important}
+#main #mang-xa-hoi>.section-label span{
+ display:inline-block!important;padding:10px 22px!important;
+ border-left:6px solid var(--yellow)!important;border-radius:0 8px 8px 0!important;
+ background:var(--red)!important;color:var(--yellow)!important;
+ font-family:var(--site-font)!important;font-size:clamp(22px,2.4vw,30px)!important;
+ font-weight:800!important;line-height:1.25!important;letter-spacing:0!important;
+ text-transform:uppercase!important;font-style:normal!important;
+}
+#viewAllSocial{font-family:var(--site-font)!important;font-weight:800!important;text-transform:uppercase!important}
+#socialArchiveList{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+#socialArchiveList .social-item{
+ position:relative;display:flex;min-width:0;min-height:88px;flex-direction:row;
+ align-items:center;gap:16px;padding:14px 4px;overflow:visible;
+ border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;
+ box-shadow:none;text-decoration:none;transform:none
+}
+#socialArchiveList .social-item:hover{background:#ffffff75;box-shadow:none}
+#socialArchiveList .social-icon{
+ width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;
+ border-radius:50%;color:#fff;font-size:21px;font-weight:800
+}
+#socialArchiveList .social-icon.youtube{background:#c8102e}
+#socialArchiveList .social-icon.facebook{background:#2463c9}
+#socialArchiveList .social-icon.tiktok{background:#171717}
+#socialArchiveList .social-copy{display:block;flex:1;min-width:0;padding:0}
+#socialArchiveList .social-title{display:block;font-size:17px;font-weight:700;line-height:1.45}
+#socialArchiveList .social-platform{display:block;margin-top:5px;color:var(--muted);font-size:13px}
+#socialArchiveList .play-button{
+ width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;
+ border-radius:50%;background:var(--red);color:#fff;font-size:16px;padding-left:2px
+}
+@media(max-width:767px){
+ #socialArchiveList .social-item{min-height:78px;gap:13px;padding:12px 2px}
+ #socialArchiveList .social-icon{width:44px;height:44px;flex-basis:44px}
+ #socialArchiveList .social-title{font-size:15px}
+ #socialArchiveList .social-platform{font-size:12px}
+ #socialArchiveList .play-button{width:36px;height:36px;flex-basis:36px}
+}
