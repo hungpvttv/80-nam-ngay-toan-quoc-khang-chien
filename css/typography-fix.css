@@ -1,0 +1,22 @@
+/* One font across the landing page. Loaded after style.css to override legacy serif declarations. */
+:root { --th-font: "Poppins", Arial, Helvetica, sans-serif; }
+html, body, body * { font-family: var(--th-font) !important; }
+body .share-button, body .articles-more, body .view-all, body .section-nav a,
+body .archive-back, body .featured-read {
+  font-family: var(--th-font) !important;
+  font-size: 14px !important; font-weight: 800 !important;
+  font-style: normal !important; text-transform: uppercase !important;
+  letter-spacing: 0 !important;
+}
+body h2.section-label, body h2.section-label span, body h2.section-heading,
+body .archive-title {
+  font-family: var(--th-font) !important; font-weight: 800 !important;
+  font-style: normal !important; text-transform: uppercase !important;
+  letter-spacing: 0 !important;
+}
+body .article-kicker {
+  font-family: var(--th-font) !important; font-weight: 800 !important;
+  font-style: normal !important; text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+body .hero-placeholder strong { font-family: var(--th-font) !important; font-weight: 800 !important; }
