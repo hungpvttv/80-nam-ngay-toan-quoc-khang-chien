@@ -1,10 +1,20 @@
 [
   {
-    "title": "80 năm Toàn quốc kháng chiến: Những giá trị cốt lõi gắn với tư tưởng Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-nhung-gia-tri-cot-loi-gan-voi-tu-tuong-ho-chi-minh-312271.htm",
+    "title": "80 năm Ngày Toàn quốc kháng chiến – Một lời hiệu triệu, triệu trái tim Việt Nam",
+    "url": "https://baothanhhoa.vn/video/80-nam-ngay-toan-quoc-khang-chien--mot-loi-hieu-trieu-trieu-trai-tim-viet-nam-312356.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-11",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-ngay-toa-w720t0-di2649d273d5101141t11143l1-screenshot-29.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -30,31 +40,11 @@
     "order": 100
   },
   {
-    "title": "Mở chuyên mục 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/mo-chuyen-muc-80-nam-ngay-toan-quoc-khang-chien-312211.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/mo-chuyen-muc-8-w1200t0-di2649d197d4094501t11250l1-80nam-toan-quoc6.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
     "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -70,6 +60,16 @@
     "order": 100
   },
   {
+    "title": "80 năm Toàn quốc kháng chiến: Những giá trị cốt lõi gắn với tư tưởng Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-nhung-gia-tri-cot-loi-gan-voi-tu-tuong-ho-chi-minh-312271.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
     "source": "Báo Thanh Hóa",
@@ -80,11 +80,21 @@
     "order": 100
   },
   {
-    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
+    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Mở chuyên mục 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/mo-chuyen-muc-80-nam-ngay-toan-quoc-khang-chien-312211.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/mo-chuyen-muc-8-w1200t0-di2649d197d4094501t11250l1-80nam-toan-quoc6.webp",
     "visible": true,
     "pinned": false,
     "order": 100
