@@ -29,7 +29,7 @@ function renderSocial(items,limit=6){
   return '<a class="social-item" href="'+validUrl(x.url)+'" target="_blank" rel="noopener noreferrer"><span class="social-icon '+c+'" aria-hidden="true">'+g+'</span><span class="social-copy"><span class="social-title">'+esc(x.title||"Video")+'</span><span class="social-platform">'+esc(label)+'</span></span><span class="play-button" aria-hidden="true">▶</span></a>';
  }).join("")||'<p class="empty-state">Chưa có video. Hãy thêm video trong CMS → Mạng xã hội.</p>';
  const more=$("#viewAllSocial");
- more.hidden=a.length<=limit;
+ more.hidden=a.length===0;
  more.textContent="XEM THÊM VIDEO →";
  more.onclick=()=>{location.href="mang-xa-hoi.html"};
 }
