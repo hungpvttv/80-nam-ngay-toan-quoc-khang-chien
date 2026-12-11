@@ -22,7 +22,6 @@
   },
   "articles": {
     "sourceUrl": "https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68",
-    "autoUpdate": true,
-    "updateIntervalMinutes": 30
+    "autoUpdate": true
   }
 }
