@@ -1,5 +1,15 @@
 [
   {
+    "title": "Chủ tịch UBND tỉnh Tô Anh Dũng: Đánh giá cụm công nghiệp bằng hiệu quả sản xuất thực chất",
+    "url": "https://baothanhhoa.vn/chu-tich-ubnd-tinh-to-anh-dung-danh-gia-cum-cong-nghiep-bang-hieu-qua-san-xuat-thuc-chat-312469.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-12",
+    "image": "https://baothanhhoa.vn/thumbnail/news/chu-tich-ubnd-t-w1200t0-di2649d197d6110232t11797l1-197d6110225t1175.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "80 năm Ngày Toàn quốc kháng chiến – Một lời hiệu triệu, triệu trái tim Việt Nam",
     "url": "https://baothanhhoa.vn/video/80-nam-ngay-toan-quoc-khang-chien--mot-loi-hieu-trieu-trieu-trai-tim-viet-nam-312356.htm",
     "source": "Báo Thanh Hóa",
@@ -50,6 +60,16 @@
     "order": 100
   },
   {
+    "title": "Triển khai nhiều hoạt động kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/trien-khai-nhieu-hoat-dong-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312220.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trien-khai-nhie-w720t0-di2649d205d4102816t11200l1-205d4102813t1124.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
     "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
     "source": "Báo Thanh Hóa",
@@ -60,11 +80,11 @@
     "order": 100
   },
   {
-    "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
-    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
+    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
+    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -90,21 +110,11 @@
     "order": 100
   },
   {
-    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
-    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
+    "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
+    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Triển khai nhiều hoạt động kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/trien-khai-nhieu-hoat-dong-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312220.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trien-khai-nhie-w720t0-di2649d205d4102816t11200l1-205d4102813t1124.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -125,6 +135,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/truyen-hinh-tru-w720t0-di2649d205d4071151t50l1.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Đoàn công tác tỉnh Thanh Hóa làm việc với Đại sứ quán Việt Nam tại Nhật Bản",
+    "url": "https://baothanhhoa.vn/doan-cong-tac-tinh-thanh-hoa-lam-viec-voi-dai-su-quan-viet-nam-tai-nhat-ban-312283.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/doan-cong-tac-t-w720t0-di2649d205d4175844t11200l1-159d4174126t1125.webp",
     "visible": true,
     "pinned": false,
     "order": 100
