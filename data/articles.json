@@ -30,11 +30,51 @@
     "order": 100
   },
   {
+    "title": "80 năm Toàn quốc kháng chiến: Những giá trị cốt lõi gắn với tư tưởng Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-nhung-gia-tri-cot-loi-gan-voi-tu-tuong-ho-chi-minh-312271.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
     "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
+    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -65,46 +105,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/mo-chuyen-muc-8-w1200t0-di2649d197d4094501t11250l1-80nam-toan-quoc6.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "80 năm Toàn quốc kháng chiến: Những giá trị cốt lõi gắn với tư tưởng Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-nhung-gia-tri-cot-loi-gan-voi-tu-tuong-ho-chi-minh-312271.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
-    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
     "visible": true,
     "pinned": false,
     "order": 100
