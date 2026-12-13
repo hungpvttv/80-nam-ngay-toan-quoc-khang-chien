@@ -1,5 +1,15 @@
 [
   {
+    "title": "Người Bí thư chi bộ trong màu áo blouse trắng",
+    "url": "https://baothanhhoa.vn/video/nguoi-bi-thu-chi-bo-trong-mau-ao-blouse-trang-312628.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-13",
+    "image": "https://baothanhhoa.vn/thumbnail/news/nguoi-bi-thu-ch-w1200t0-di2649d369d0203359t11920l1-bt4.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "20 giờ 03 phút ngày 19/12/1946 - Thời khắc lịch sử",
     "url": "https://baothanhhoa.vn/video/20-gio-03-phut-ngay-19-12-1946-thoi-khac-lich-su-312553.htm",
     "source": "Báo Thanh Hóa",
@@ -20,31 +30,21 @@
     "order": 100
   },
   {
+    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
     "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "80 năm Toàn quốc kháng chiến: Những giá trị cốt lõi gắn với tư tưởng Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-nhung-gia-tri-cot-loi-gan-voi-tu-tuong-ho-chi-minh-312271.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -70,11 +70,21 @@
     "order": 100
   },
   {
-    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
+    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "80 năm Toàn quốc kháng chiến: Những giá trị cốt lõi gắn với tư tưởng Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-nhung-gia-tri-cot-loi-gan-voi-tu-tuong-ho-chi-minh-312271.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-06",
     "image": "https://baothanhhoa.vn/thumbnail/news/tong-bi-thu-chu-w720t0-di2648d205d0065528t11200l1-ban-sao-16.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tổng duyệt lần thứ nhất lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/tong-duyet-lan-thu-nhat-le-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-311638.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-05",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tong-duyet-lan--w720t0-di2648d177d6201250t1820l1-150d4193947t1162.webp",
     "visible": true,
     "pinned": false,
     "order": 100
