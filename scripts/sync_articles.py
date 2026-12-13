@@ -2,11 +2,10 @@ import json
 import os
 import re
 import sys
-import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
-# Scheduled topic feed synchronizer; metadata is sourced from the official topic pages.
+
 import requests
 from bs4 import BeautifulSoup
 
@@ -14,7 +13,16 @@ DEFAULT_TOPIC = "https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_FILE = os.path.join(ROOT, "data", "site.json")
 OUT_FILE = os.path.join(ROOT, "data", "articles.json")
-TOPIC_PATH = urlparse(DEFAULT_TOPIC).path.rstrip("/")
+
+# Stop before the site-wide widgets that follow the topic's own article list.
+WIDGET_HEADINGS = (
+    "vận hành chính quyền địa phương hai cấp",
+    "đọc nhiều nhất",
+    "vấn đề và sự kiện",
+    "sản phẩm thương hiệu xứ thanh",
+    "báo hằng tháng",
+    "đọc báo giấy",
+)
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; ThanhHoaLandingPageBot/1.0; +https://github.com/hungpvttv/80-nam-ngay-toan-quoc-khang-chien)",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -23,6 +31,7 @@ HEADERS = {
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
+
 def read_json(path, fallback):
     try:
         with open(path, "r", encoding="utf-8") as f:
@@ -30,8 +39,48 @@ def read_json(path, fallback):
     except (FileNotFoundError, json.JSONDecodeError):
         return fallback
 
+
 def clean_text(value):
     return re.sub(r"\s+", " ", value or "").strip()
+
+
+def normalized_heading(value):
+    return clean_text(value).lower()
+
+
+def is_widget_heading(node):
+    if not node.name or not re.fullmatch(r"h[1-6]", node.name.lower()):
+        return False
+    text = normalized_heading(node.get_text(" ", strip=True))
+    return any(marker in text for marker in WIDGET_HEADINGS)
+
+
+def nodes_before_widgets(soup):
+    """Return ordered anchors from the topic listing, never from sidebar widgets.
+
+    Fail closed if the known boundary between the topic feed and site-wide widgets
+    cannot be identified. This prevents a changed publisher layout from silently
+    importing unrelated stories.
+    """
+    boundary = None
+    for heading in soup.find_all(re.compile(r"^h[1-6]$", re.I)):
+        if is_widget_heading(heading):
+            boundary = heading
+            break
+    if boundary is None:
+        raise RuntimeError(
+            "Could not locate the end of the topic article list (widget heading missing); "
+            "refusing to scrape site-wide widgets."
+        )
+
+    anchors = []
+    for node in soup.find_all(["h1", "h2", "h3", "h4", "h5", "h6", "a"]):
+        if node is boundary:
+            break
+        if node.name == "a":
+            anchors.append(node)
+    return anchors
+
 
 def absolute_url(value, base):
     if not value:
@@ -42,38 +91,33 @@ def absolute_url(value, base):
         return ""
     return urlunparse((p.scheme, p.netloc, p.path, "", "", ""))
 
+
 def article_links(soup, page_url):
     found = {}
-    for a in soup.select("a[href]"):
+    for a in nodes_before_widgets(soup):
         href = absolute_url(a.get("href"), page_url)
         title = clean_text(a.get_text(" ", strip=True)) or clean_text(a.get("title", ""))
-        if not href or not href.lower().endswith(".htm") or len(title) < 12:
+        if not href or not urlparse(href).path.lower().endswith(".htm") or len(title) < 12:
             continue
-        if href in found:
-            continue
-        found[href] = title
+        if href not in found:
+            found[href] = title
     return found
+
 
 def next_page_urls(soup, current_url):
     urls = []
-    for a in soup.select('a[rel="next"], a[href]'):
+    for a in nodes_before_widgets(soup):
         label = clean_text(a.get_text(" ", strip=True)).lower()
         href = a.get("href", "")
-        if a.get("rel") and "next" in a.get("rel"):
+        rel = a.get("rel") or []
+        if isinstance(rel, str):
+            rel = [rel]
+        if "next" in rel or any(x in label for x in ("xem thêm", "trang sau", "tiếp theo", "next")):
             u = urljoin(current_url, href)
-            if urlparse(u).netloc.endswith("baothanhhoa.vn"):
+            if urlparse(u).netloc.lower().endswith("baothanhhoa.vn") and u != current_url:
                 urls.append(u)
-        elif any(x in label for x in ("xem thêm", "trang sau", "tiếp theo", "next")):
-            u = urljoin(current_url, href)
-            if urlparse(u).netloc.endswith("baothanhhoa.vn") and u != current_url:
-                urls.append(u)
-    for node in soup.select("[data-url], [data-href]"):
-        label = clean_text(node.get_text(" ", strip=True)).lower()
-        if any(x in label for x in ("xem thêm", "trang sau", "tiếp theo", "next")):
-            u = node.get("data-url") or node.get("data-href")
-            if u:
-                urls.append(urljoin(current_url, u))
     return list(dict.fromkeys(urls))
+
 
 def fetch_listing(topic_url):
     collected = {}
@@ -84,7 +128,6 @@ def fetch_listing(topic_url):
         if queue:
             url = queue.pop(0)
         else:
-            # Fallback for sites whose “load more” control uses a page query parameter.
             parsed = urlparse(topic_url)
             params = parse_qs(parsed.query)
             params["page"] = [str(page_number)]
@@ -101,12 +144,11 @@ def fetch_listing(topic_url):
         for nxt in next_page_urls(soup, url):
             if nxt not in visited and nxt not in queue:
                 queue.append(nxt)
-        # The topic page may expose pagination through a query parameter rather than a normal link.
-        # Stop when the page repeats the same article set.
         if len(collected) == before:
             break
         page_number += 1
     return collected
+
 
 def article_metadata(item):
     url, fallback_title = item
@@ -114,9 +156,7 @@ def article_metadata(item):
         response = SESSION.get(url, timeout=25)
         response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
-        # Every URL collected from the official topic listing belongs in
-        # the landing page's Báo điện tử section. Do not require a backlink
-        # from the detail page: video and special content pages may omit it.
+
         def meta(*selectors):
             for selector in selectors:
                 tag = soup.select_one(selector)
@@ -125,6 +165,7 @@ def article_metadata(item):
                     if value:
                         return clean_text(value)
             return ""
+
         title = meta('meta[property="og:title"]', 'meta[name="twitter:title"]') or clean_text((soup.find("h1") or {}).get_text(" ", strip=True)) or fallback_title
         image = meta('meta[property="og:image"]', 'meta[name="twitter:image"]')
         if image:
@@ -155,6 +196,20 @@ def article_metadata(item):
         print(f"Article fetch failed: {url} :: {exc}", file=sys.stderr)
         return None
 
+
+def date_key(item):
+    raw = item.get("date", "")
+    for fmt in ("%Y-%m-%d", "%d/%m/%Y"):
+        try:
+            return datetime.strptime(raw[:10], fmt).timestamp()
+        except ValueError:
+            pass
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return 0
+
+
 def main():
     site = read_json(SITE_FILE, {})
     article_config = site.get("articles") or {}
@@ -162,13 +217,19 @@ def main():
     if article_config.get("autoUpdate", True) is False and event_name != "workflow_dispatch":
         print("Automatic topic sync is disabled in CMS; scheduled sync skipped.")
         return
+
     source = article_config.get("sourceUrl") or DEFAULT_TOPIC
     topic_url = source if source.startswith("https://baothanhhoa.vn/topic/") else DEFAULT_TOPIC
     print(f"Fetching topic: {topic_url}")
     candidates = fetch_listing(topic_url)
-    print(f"Found {len(candidates)} candidate article links on topic listing.")
+    print(f"Found {len(candidates)} links inside the topic article list (site widgets excluded).")
+
     previous = read_json(OUT_FILE, [])
-    previous_by_url = {x.get("url"): x for x in previous if isinstance(x, dict) and x.get("url")}
+    previous_by_url = {
+        x.get("url"): x for x in previous
+        if isinstance(x, dict) and x.get("url")
+    }
+
     results = []
     with ThreadPoolExecutor(max_workers=6) as pool:
         futures = [pool.submit(article_metadata, item) for item in candidates.items()]
@@ -181,29 +242,18 @@ def main():
                 if key in old:
                     article[key] = old[key]
             results.append(article)
+
     if not results:
-        raise RuntimeError("No topic-tagged articles were verified. Keeping existing articles.json unchanged.")
-    def date_key(item):
-        raw = item.get("date", "")
-        for fmt in ("%Y-%m-%d", "%d/%m/%Y"):
-            try:
-                return datetime.strptime(raw[:10], fmt).timestamp()
-            except ValueError:
-                pass
-        try:
-            return datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
-        except ValueError:
-            return 0
-    # Retain previously discovered topic articles if the publisher changes pagination or removes older cards.
-    known = {x.get("url"): x for x in results if x.get("url")}
-    for old in previous:
-        if isinstance(old, dict) and old.get("url") and old["url"] not in known:
-            results.append(old)
+        raise RuntimeError("No topic-list articles were retrieved. Keeping existing articles.json unchanged.")
+
+    # Important: do not append old URLs absent from the current topic listing.
+    # That old retention behavior kept unrelated stories in the landing page forever.
     results.sort(key=date_key, reverse=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"Updated {OUT_FILE} with {len(results)} verified topic articles.")
+    print(f"Updated {OUT_FILE} with {len(results)} articles from the topic listing only.")
+
 
 if __name__ == "__main__":
     main()
