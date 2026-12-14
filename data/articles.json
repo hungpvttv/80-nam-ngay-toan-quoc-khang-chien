@@ -20,6 +20,16 @@
     "order": 100
   },
   {
+    "title": "“Lời kêu gọi Toàn quốc kháng chiến” của Chủ tịch Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-312575.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-13",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w1200t0-di2650d146d1080549t11529l1-sapo15.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "80 năm Ngày Toàn quốc kháng chiến – Một lời hiệu triệu, triệu trái tim Việt Nam",
     "url": "https://baothanhhoa.vn/video/80-nam-ngay-toan-quoc-khang-chien--mot-loi-hieu-trieu-trieu-trai-tim-viet-nam-312356.htm",
     "source": "Báo Thanh Hóa",
@@ -30,41 +40,21 @@
     "order": 100
   },
   {
-    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
-    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
     "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -85,6 +75,26 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
+    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-10",
+    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-07",
     "image": "https://baothanhhoa.vn/thumbnail/news/tang-cuong-truc-w720t0-di2649d177d1195554t1820l1-165d4090141t1251.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự Chương trình nghệ thuật chính luận đặc biệt “Lời thề non sông”",
-    "url": "https://baothanhhoa.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song-311647.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-06",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tong-bi-thu-chu-w720t0-di2648d205d0065528t11200l1-ban-sao-16.webp",
     "visible": true,
     "pinned": false,
     "order": 100
