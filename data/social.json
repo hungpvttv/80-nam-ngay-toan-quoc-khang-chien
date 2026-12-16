@@ -38,5 +38,29 @@
     "visible": true,
     "pinned": false,
     "order": 100
+  },
+  {
+    "title": "Thanh Hóa - Hậu phương lớn trong Kháng chiến chống Pháp",
+    "url": "https://www.facebook.com/reel/1708005568033094",
+    "type": "Facebook Reels",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Thanh Hóa - Hậu phương lớn trong Kháng chiến chống Pháp",
+    "url": "https://www.youtube.com/shorts/UFKehFlIXjg",
+    "type": "YouTube Shorts",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Thanh Hóa - Hậu phương lớn trong Kháng chiến chống Pháp",
+    "url": "https://www.tiktok.com/@truyenhinhthanhhoa.ttv/video/7719462758680481044",
+    "type": "TikTok Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
   }
 ]
