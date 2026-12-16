@@ -62,5 +62,13 @@
     "visible": true,
     "pinned": false,
     "order": 100
+  },
+  {
+    "title": "Ký ức về những ngày toàn quốc kháng chiến",
+    "url": "https://www.youtube.com/shorts/GoapxZHNiS8",
+    "type": "YouTube Shorts",
+    "visible": true,
+    "pinned": false,
+    "order": 100
   }
 ]
