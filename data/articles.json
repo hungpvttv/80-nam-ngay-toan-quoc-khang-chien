@@ -20,21 +20,21 @@
     "order": 100
   },
   {
-    "title": "Ngày Toàn quốc kháng chiến: Bài học về ý chí độc lập và sức mạnh toàn dân",
-    "url": "https://baothanhhoa.vn/ngay-toan-quoc-khang-chien-bai-hoc-ve-y-chi-doc-lap-va-suc-manh-toan-dan-312811.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ngay-toan-quoc--w720t0-di2650d177d2085717t1720l1-557593861-121417.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Khai mạc Triển lãm tranh cổ động tuyên truyền kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/khai-mac-trien-lam-tranh-co-dong-tuyen-truyen-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312833.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
     "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2650d197d2114738t11200l1-348d2110909t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Vẹn nguyên giá trị lịch sử của Bản hùng ca mùa Đông năm 1946",
+    "url": "https://baothanhhoa.vn/ven-nguyen-gia-tri-lich-su-cua-ban-hung-ca-mua-dong-nam-1946-312804.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ven-nguyen-gia--w720t0-di2650d177d2084614t1820l1-557593861-121414.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -50,11 +50,11 @@
     "order": 100
   },
   {
-    "title": "Vẹn nguyên giá trị lịch sử của Bản hùng ca mùa Đông năm 1946",
-    "url": "https://baothanhhoa.vn/ven-nguyen-gia-tri-lich-su-cua-ban-hung-ca-mua-dong-nam-1946-312804.htm",
+    "title": "Ngày Toàn quốc kháng chiến: Bài học về ý chí độc lập và sức mạnh toàn dân",
+    "url": "https://baothanhhoa.vn/ngay-toan-quoc-khang-chien-bai-hoc-ve-y-chi-doc-lap-va-suc-manh-toan-dan-312811.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ven-nguyen-gia--w720t0-di2650d177d2084614t1820l1-557593861-121414.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ngay-toan-quoc--w720t0-di2650d177d2085717t1720l1-557593861-121417.webp",
     "visible": true,
     "pinned": false,
     "order": 100
