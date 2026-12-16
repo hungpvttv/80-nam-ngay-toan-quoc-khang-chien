@@ -20,16 +20,6 @@
     "order": 100
   },
   {
-    "title": "Lời hịch non sông",
-    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "80 năm Toàn quốc kháng chiến: Hai nhân chứng bách niên và lời thề mùa đông 1946",
     "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-hai-nhan-chung-bach-nien-va-loi-the-mua-dong-1946-312949.htm",
     "source": "Báo Thanh Hóa",
@@ -40,21 +30,11 @@
     "order": 100
   },
   {
-    "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
-    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
+    "title": "Lời hịch non sông",
+    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -90,6 +70,26 @@
     "order": 100
   },
   {
+    "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
+    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Vẹn nguyên giá trị lịch sử của Bản hùng ca mùa Đông năm 1946",
     "url": "https://baothanhhoa.vn/ven-nguyen-gia-tri-lich-su-cua-ban-hung-ca-mua-dong-nam-1946-312804.htm",
     "source": "Báo Thanh Hóa",
@@ -110,21 +110,21 @@
     "order": 100
   },
   {
-    "title": "Kể chuyện truyền thống, giáo dục lòng yêu nước cho học sinh xã Thắng Lợi",
-    "url": "https://baothanhhoa.vn/ke-chuyen-truyen-thong-giao-duc-long-yeu-nuoc-cho-hoc-sinh-xa-thang-loi-312751.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-14",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ke-chuyen-truye-w1200t0-di2650d245d1171343t11280l1-149d1164001t1124.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Nhiều hoạt động hấp dẫn tại Tuần Văn hóa - Du lịch Thanh Hóa năm 2026",
     "url": "https://baothanhhoa.vn/nhieu-hoat-dong-hap-dan-tai-tuan-van-hoa-du-lich-thanh-hoa-nam-2026-312695.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-14",
     "image": "https://baothanhhoa.vn/thumbnail/news/nhieu-hoat-dong-w720t0-di2650d206d1113107t11200l1-dl-12.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Kể chuyện truyền thống, giáo dục lòng yêu nước cho học sinh xã Thắng Lợi",
+    "url": "https://baothanhhoa.vn/ke-chuyen-truyen-thong-giao-duc-long-yeu-nuoc-cho-hoc-sinh-xa-thang-loi-312751.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-14",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ke-chuyen-truye-w1200t0-di2650d245d1171343t11280l1-149d1164001t1124.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -140,21 +140,21 @@
     "order": 100
   },
   {
-    "title": "20 giờ 03 phút ngày 19/12/1946 - Thời khắc lịch sử",
-    "url": "https://baothanhhoa.vn/video/20-gio-03-phut-ngay-19-12-1946-thoi-khac-lich-su-312553.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-13",
-    "image": "https://baothanhhoa.vn/thumbnail/news/20-gio-03-phut--w1200t0-di2649d369d0083959t11920l1-thay-video-o-ay6.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "“Lời kêu gọi Toàn quốc kháng chiến” của Chủ tịch Hồ Chí Minh",
     "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-312575.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-13",
     "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w1200t0-di2650d146d1080549t11529l1-sapo15.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "20 giờ 03 phút ngày 19/12/1946 - Thời khắc lịch sử",
+    "url": "https://baothanhhoa.vn/video/20-gio-03-phut-ngay-19-12-1946-thoi-khac-lich-su-312553.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-13",
+    "image": "https://baothanhhoa.vn/thumbnail/news/20-gio-03-phut--w1200t0-di2649d369d0083959t11920l1-thay-video-o-ay6.webp",
     "visible": true,
     "pinned": false,
     "order": 100
