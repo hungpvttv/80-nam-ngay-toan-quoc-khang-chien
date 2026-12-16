@@ -1,40 +1,60 @@
 [
   {
+    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
+    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lời hịch non sông",
+    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "80 năm Toàn quốc kháng chiến: Hai nhân chứng bách niên và lời thề mùa đông 1946",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-hai-nhan-chung-bach-nien-va-loi-the-mua-dong-1946-312949.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2650d177d3093926t1820l1-557593861-121411.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
+    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
     "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Ký ức những ngày đầu toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/ky-uc-nhung-ngay-dau-toan-quoc-khang-chien-312771.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ky-uc-nhung-nga-w720t0-di2650d177d1213244t11200l1-300d3163355t1123.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Khai mạc Triển lãm tranh cổ động tuyên truyền kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-tranh-co-dong-tuyen-truyen-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312833.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2650d197d2114738t11200l1-348d2110909t1126.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Vẹn nguyên giá trị lịch sử của Bản hùng ca mùa Đông năm 1946",
-    "url": "https://baothanhhoa.vn/ven-nguyen-gia-tri-lich-su-cua-ban-hung-ca-mua-dong-nam-1946-312804.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ven-nguyen-gia--w720t0-di2650d177d2084614t1820l1-557593861-121414.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -50,6 +70,16 @@
     "order": 100
   },
   {
+    "title": "Khai mạc Triển lãm tranh cổ động tuyên truyền kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-tranh-co-dong-tuyen-truyen-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312833.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2650d197d2114738t11200l1-348d2110909t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Ngày Toàn quốc kháng chiến: Bài học về ý chí độc lập và sức mạnh toàn dân",
     "url": "https://baothanhhoa.vn/ngay-toan-quoc-khang-chien-bai-hoc-ve-y-chi-doc-lap-va-suc-manh-toan-dan-312811.htm",
     "source": "Báo Thanh Hóa",
@@ -60,11 +90,21 @@
     "order": 100
   },
   {
-    "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
-    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
+    "title": "Vẹn nguyên giá trị lịch sử của Bản hùng ca mùa Đông năm 1946",
+    "url": "https://baothanhhoa.vn/ven-nguyen-gia-tri-lich-su-cua-ban-hung-ca-mua-dong-nam-1946-312804.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ven-nguyen-gia--w720t0-di2650d177d2084614t1820l1-557593861-121414.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Ký ức những ngày đầu toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/ky-uc-nhung-ngay-dau-toan-quoc-khang-chien-312771.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ky-uc-nhung-nga-w720t0-di2650d177d1213244t11200l1-300d3163355t1123.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -100,21 +140,21 @@
     "order": 100
   },
   {
-    "title": "“Lời kêu gọi Toàn quốc kháng chiến” của Chủ tịch Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-312575.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-13",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w1200t0-di2650d146d1080549t11529l1-sapo15.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "20 giờ 03 phút ngày 19/12/1946 - Thời khắc lịch sử",
     "url": "https://baothanhhoa.vn/video/20-gio-03-phut-ngay-19-12-1946-thoi-khac-lich-su-312553.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-13",
     "image": "https://baothanhhoa.vn/thumbnail/news/20-gio-03-phut--w1200t0-di2649d369d0083959t11920l1-thay-video-o-ay6.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "“Lời kêu gọi Toàn quốc kháng chiến” của Chủ tịch Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-312575.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-13",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w1200t0-di2650d146d1080549t11529l1-sapo15.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -155,46 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Thăm nơi Bác Hồ viết Lời kêu gọi Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/tham-noi-bac-ho-viet-loi-keu-goi-toan-quoc-khang-chien-312256.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tham-noi-bac-ho-w720t0-di2649d205d4144926t01053l1-download2.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Từ lời hiệu triệu toàn dân đến thắng lợi của cuộc kháng chiến trường kỳ",
-    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-toan-dan-den-thang-loi-cua-cuoc-khang-chien-truong-ky-312163.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w1200t0-di2649d194d3195011t11920l1-cover-19-12-1948.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026",
-    "url": "https://baothanhhoa.vn/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-312212.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/khai-mac-trien--w720t0-di2649d205d4144330t08357l1-download7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Khai mạc Triển lãm Quốc phòng Quốc tế Việt Nam năm 2026",
-    "url": "https://baothanhhoa.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-nam-2026-312259.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/phat-bieu-cua-t-w720t0-di2649d205d4145803t11200l1-16.webp",
     "visible": true,
     "pinned": false,
     "order": 100
