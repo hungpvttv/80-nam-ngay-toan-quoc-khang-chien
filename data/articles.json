@@ -10,21 +10,11 @@
     "order": 100
   },
   {
-    "title": "Lời hịch non sông",
-    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
+    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
-    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -40,11 +30,21 @@
     "order": 100
   },
   {
-    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
+    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
+    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lời hịch non sông",
+    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
     "visible": true,
     "pinned": false,
     "order": 100
