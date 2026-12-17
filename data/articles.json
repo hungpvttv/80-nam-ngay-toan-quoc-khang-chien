@@ -1,10 +1,20 @@
 [
   {
-    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
+    "title": "Lan tỏa ký ức toàn quốc kháng chiến trong các cơ sở giáo dục",
+    "url": "https://baothanhhoa.vn/lan-toa-ky-uc-toan-quoc-khang-chien-trong-cac-co-so-giao-duc-313043.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lời hịch non sông",
+    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -30,11 +40,21 @@
     "order": 100
   },
   {
-    "title": "Lời hịch non sông",
-    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
+    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
+    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -45,6 +65,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
     "image": "https://baothanhhoa.vn/thumbnail/news/quan-khu-9-trun-w720t0-di2650d177d2143608t1820l1-300d3163355t1129.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -70,21 +100,11 @@
     "order": 100
   },
   {
-    "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
+    "title": "Ký ức những ngày đầu toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/ky-uc-nhung-ngay-dau-toan-quoc-khang-chien-312771.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
-    "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ky-uc-nhung-nga-w720t0-di2650d177d1213244t11200l1-300d3163355t1123.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -100,11 +120,11 @@
     "order": 100
   },
   {
-    "title": "Ký ức những ngày đầu toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/ky-uc-nhung-ngay-dau-toan-quoc-khang-chien-312771.htm",
+    "title": "Kể chuyện truyền thống, giáo dục lòng yêu nước cho học sinh xã Thắng Lợi",
+    "url": "https://baothanhhoa.vn/ke-chuyen-truyen-thong-giao-duc-long-yeu-nuoc-cho-hoc-sinh-xa-thang-loi-312751.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ky-uc-nhung-nga-w720t0-di2650d177d1213244t11200l1-300d3163355t1123.webp",
+    "date": "2026-12-14",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ke-chuyen-truye-w1200t0-di2650d245d1171343t11280l1-149d1164001t1124.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -115,16 +135,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-14",
     "image": "https://baothanhhoa.vn/thumbnail/news/nhieu-hoat-dong-w720t0-di2650d206d1113107t11200l1-dl-12.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Kể chuyện truyền thống, giáo dục lòng yêu nước cho học sinh xã Thắng Lợi",
-    "url": "https://baothanhhoa.vn/ke-chuyen-truyen-thong-giao-duc-long-yeu-nuoc-cho-hoc-sinh-xa-thang-loi-312751.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-14",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ke-chuyen-truye-w1200t0-di2650d245d1171343t11280l1-149d1164001t1124.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Trình diễn 19 UAV mang cờ Tổ quốc tại khai mạc Triển lãm Quốc phòng quốc tế 2026",
-    "url": "https://baothanhhoa.vn/trinh-dien-19-uav-mang-co-to-quoc-tai-khai-mac-trien-lam-quoc-phong-quoc-te-2026-312263.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trinh-dien-19-u-w720t0-di2649d177d4152428t1820l1-155d5161002t1257.webp",
     "visible": true,
     "pinned": false,
     "order": 100
