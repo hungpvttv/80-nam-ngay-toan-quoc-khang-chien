@@ -1,10 +1,30 @@
 [
   {
+    "title": "Từ hậu phương Thanh Hóa đến Chiến thắng Điện Biên Phủ",
+    "url": "https://baothanhhoa.vn/tu-hau-phuong-thanh-hoa-den-chien-thang-dien-bien-phu-313041.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-hau-phuong-t-w720t0-di2650d177d3212805t11200l1-177d3212752t1129.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Lan tỏa ký ức toàn quốc kháng chiến trong các cơ sở giáo dục",
     "url": "https://baothanhhoa.vn/lan-toa-ky-uc-toan-quoc-khang-chien-trong-cac-co-so-giao-duc-313043.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lời hịch non sông",
+    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -20,16 +40,6 @@
     "order": 100
   },
   {
-    "title": "80 năm Toàn quốc kháng chiến: Hai nhân chứng bách niên và lời thề mùa đông 1946",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-hai-nhan-chung-bach-nien-va-loi-the-mua-dong-1946-312949.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2650d177d3093926t1820l1-557593861-121411.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
     "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
     "source": "Báo Thanh Hóa",
@@ -40,11 +50,21 @@
     "order": 100
   },
   {
-    "title": "Lời hịch non sông",
-    "url": "https://baothanhhoa.vn/loi-hich-non-song-312903.htm",
+    "title": "80 năm Toàn quốc kháng chiến: Hai nhân chứng bách niên và lời thề mùa đông 1946",
+    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-hai-nhan-chung-bach-nien-va-loi-the-mua-dong-1946-312949.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2650d177d3093926t1820l1-557593861-121411.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -70,16 +90,6 @@
     "order": 100
   },
   {
-    "title": "Trao giải Liên hoan xe tuyên truyền lưu động và biểu diễn văn nghệ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/trao-giai-lien-hoan-xe-tuyen-truyen-luu-dong-va-bieu-dien-van-nghe-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312922.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/trao-giai-lien--w720t0-di2650d197d2215850t11200l1-348d2213028t1128.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Khai mạc Triển lãm tranh cổ động tuyên truyền kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/khai-mac-trien-lam-tranh-co-dong-tuyen-truyen-ky-niem-80-nam-ngay-toan-quoc-khang-chien-312833.htm",
     "source": "Báo Thanh Hóa",
@@ -100,21 +110,21 @@
     "order": 100
   },
   {
-    "title": "Ký ức những ngày đầu toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/ky-uc-nhung-ngay-dau-toan-quoc-khang-chien-312771.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/ky-uc-nhung-nga-w720t0-di2650d177d1213244t11200l1-300d3163355t1123.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Vẹn nguyên giá trị lịch sử của Bản hùng ca mùa Đông năm 1946",
     "url": "https://baothanhhoa.vn/ven-nguyen-gia-tri-lich-su-cua-ban-hung-ca-mua-dong-nam-1946-312804.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
     "image": "https://baothanhhoa.vn/thumbnail/news/ven-nguyen-gia--w720t0-di2650d177d2084614t1820l1-557593861-121414.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Ký ức những ngày đầu toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/ky-uc-nhung-ngay-dau-toan-quoc-khang-chien-312771.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/ky-uc-nhung-nga-w720t0-di2650d177d1213244t11200l1-300d3163355t1123.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-10",
     "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4155214t1820l1-1793976608713-38.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "80 năm Toàn quốc kháng chiến: Tiếp nối truyền thống, nêu cao trách nhiệm đảng viên",
-    "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-tiep-noi-truyen-thong-neu-cao-trach-nhiem-dang-vien-312269.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-10",
-    "image": "https://baothanhhoa.vn/thumbnail/news/80-nam-toan-quo-w720t0-di2649d177d4154114t1820l1-266d3093338t1247.webp",
     "visible": true,
     "pinned": false,
     "order": 100
