@@ -70,5 +70,13 @@
     "visible": true,
     "pinned": false,
     "order": 100
+  },
+  {
+    "title": " Chương trình biểu diễn văn nghệ quần chúng “Toàn quốc kháng chiến - Khúc tráng ca bất diệt”",
+    "url": "https://www.youtube.com/watch?v=O0L256yPrbA",
+    "type": "YouTube Video",
+    "visible": true,
+    "pinned": false,
+    "order": 100
   }
 ]
