@@ -1,35 +1,5 @@
 [
   {
-    "title": "Nhiều hoạt động của tuổi trẻ Thanh Hóa nhân Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/nhieu-hoat-dong-cua-tuoi-tre-thanh-hoa-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313157.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/nhieu-hoat-dong-w720t0-di2650d151d4152148t11000l1-27.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Từ hậu phương Thanh Hóa đến Chiến thắng Điện Biên Phủ",
-    "url": "https://baothanhhoa.vn/tu-hau-phuong-thanh-hoa-den-chien-thang-dien-bien-phu-313041.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-hau-phuong-t-w720t0-di2650d177d3212805t11200l1-177d3212752t1129.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Những “địa chỉ đỏ” ghi dấu lịch sử Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/nhung-dia-chi-do-ghi-dau-lich-su-ngay-toan-quoc-khang-chien-313129.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/nhung-dia-chi-d-w720t0-di2650d177d4141253t1800l1-557593861-121414.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tri ân những cống hiến, hi sinh vì độc lập, tự do của dân tộc",
     "url": "https://baothanhhoa.vn/tri-an-nhung-cong-hien-hi-sinh-vi-doc-lap-tu-do-cua-dan-toc-313159.htm",
     "source": "Báo Thanh Hóa",
@@ -50,11 +20,41 @@
     "order": 100
   },
   {
+    "title": "Nhiều hoạt động của tuổi trẻ Thanh Hóa nhân Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/nhieu-hoat-dong-cua-tuoi-tre-thanh-hoa-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313157.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/nhieu-hoat-dong-w720t0-di2650d151d4152148t11000l1-27.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Lan tỏa ký ức toàn quốc kháng chiến trong các cơ sở giáo dục",
     "url": "https://baothanhhoa.vn/lan-toa-ky-uc-toan-quoc-khang-chien-trong-cac-co-so-giao-duc-313043.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Từ hậu phương Thanh Hóa đến Chiến thắng Điện Biên Phủ",
+    "url": "https://baothanhhoa.vn/tu-hau-phuong-thanh-hoa-den-chien-thang-dien-bien-phu-313041.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-hau-phuong-t-w720t0-di2650d177d3212805t11200l1-177d3212752t1129.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Những “địa chỉ đỏ” ghi dấu lịch sử Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/nhung-dia-chi-do-ghi-dau-lich-su-ngay-toan-quoc-khang-chien-313129.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/nhung-dia-chi-d-w720t0-di2650d177d4141253t1800l1-557593861-121414.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -110,21 +110,21 @@
     "order": 100
   },
   {
-    "title": "Quân khu 9 trưng bày hơn 300 hiện vật tái hiện khí phách Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/quan-khu-9-trung-bay-hon-300-hien-vat-tai-hien-khi-phach-toan-quoc-khang-chien-312871.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-15",
-    "image": "https://baothanhhoa.vn/thumbnail/news/quan-khu-9-trun-w720t0-di2650d177d2143608t1820l1-300d3163355t1129.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Từ lời hiệu triệu non sông đến hậu phương lớn Thanh Hóa",
     "url": "https://baothanhhoa.vn/tu-loi-hieu-trieu-non-song-den-hau-phuong-lon-thanh-hoa-312900.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-15",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-loi-hieu-tri-w720t0-di2650d205d2183941t1818l1-image0019.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Quân khu 9 trưng bày hơn 300 hiện vật tái hiện khí phách Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/quan-khu-9-trung-bay-hon-300-hien-vat-tai-hien-khi-phach-toan-quoc-khang-chien-312871.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-15",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quan-khu-9-trun-w720t0-di2650d177d2143608t1820l1-300d3163355t1129.webp",
     "visible": true,
     "pinned": false,
     "order": 100
