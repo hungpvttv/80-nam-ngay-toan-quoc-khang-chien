@@ -50,31 +50,11 @@
     "order": 100
   },
   {
-    "title": "Lan tỏa ký ức toàn quốc kháng chiến trong các cơ sở giáo dục",
-    "url": "https://baothanhhoa.vn/lan-toa-ky-uc-toan-quoc-khang-chien-trong-cac-co-so-giao-duc-313043.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tỉnh đoàn thăm, tặng quà gia đình chính sách, người có công với cách mạng",
     "url": "https://baothanhhoa.vn/tinh-doan-tham-tang-qua-gia-dinh-chinh-sach-nguoi-co-cong-voi-cach-mang-313119.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/tinh-doan-tham--w720t0-di2650d197d4164749t11200l1-207d4161314t1121.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tri ân những cống hiến, hi sinh vì độc lập, tự do của dân tộc",
-    "url": "https://baothanhhoa.vn/tri-an-nhung-cong-hien-hi-sinh-vi-doc-lap-tu-do-cua-dan-toc-313159.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-nhung-co-w720t0-di2650d197d4165137t11200l1-279d4164019t1126.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -90,21 +70,31 @@
     "order": 100
   },
   {
-    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
+    "title": "Tri ân những cống hiến, hi sinh vì độc lập, tự do của dân tộc",
+    "url": "https://baothanhhoa.vn/tri-an-nhung-cong-hien-hi-sinh-vi-doc-lap-tu-do-cua-dan-toc-313159.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-nhung-co-w720t0-di2650d197d4165137t11200l1-279d4164019t1126.webp",
     "visible": true,
     "pinned": false,
     "order": 100
   },
   {
-    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
-    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
+    "title": "Lan tỏa ký ức toàn quốc kháng chiến trong các cơ sở giáo dục",
+    "url": "https://baothanhhoa.vn/lan-toa-ky-uc-toan-quoc-khang-chien-trong-cac-co-so-giao-duc-313043.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -125,6 +115,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
     "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
+    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
     "visible": true,
     "pinned": false,
     "order": 100
