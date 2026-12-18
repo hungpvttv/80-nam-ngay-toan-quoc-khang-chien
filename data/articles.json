@@ -20,21 +20,21 @@
     "order": 100
   },
   {
-    "title": "Phó Chủ tịch UBND tỉnh Đầu Thanh Tùng thăm, tặng quà thương binh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/pho-chu-tich-ubnd-tinh-dau-thanh-tung-tham-tang-qua-thuong-binh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313276.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-18",
-    "image": "https://baothanhhoa.vn/thumbnail/news/pho-chu-tich-ub-w720t0-di2650d197d5162212t11200l1-157d5161114t1127.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Lời kêu gọi Toàn quốc kháng chiến: Dấu mốc chủ nghĩa anh hùng cách mạng Thanh Hóa trong thời đại Hồ Chí Minh",
     "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-dau-moc-chu-nghia-anh-hung-cach-mang-thanh-hoa-trong-thoi-dai-ho-chi-minh-313220.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-18",
     "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d205d5093542t04179l1-download3.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Phó Chủ tịch UBND tỉnh Đầu Thanh Tùng thăm, tặng quà thương binh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/pho-chu-tich-ubnd-tinh-dau-thanh-tung-tham-tang-qua-thuong-binh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313276.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-18",
+    "image": "https://baothanhhoa.vn/thumbnail/news/pho-chu-tich-ub-w720t0-di2650d197d5162212t11200l1-157d5161114t1127.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -60,21 +60,21 @@
     "order": 100
   },
   {
-    "title": "Tỉnh đoàn thăm, tặng quà gia đình chính sách, người có công với cách mạng",
-    "url": "https://baothanhhoa.vn/tinh-doan-tham-tang-qua-gia-dinh-chinh-sach-nguoi-co-cong-voi-cach-mang-313119.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tinh-doan-tham--w720t0-di2650d197d4164749t11200l1-207d4161314t1121.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Nhiều hoạt động của tuổi trẻ Thanh Hóa nhân Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/nhieu-hoat-dong-cua-tuoi-tre-thanh-hoa-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313157.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/nhieu-hoat-dong-w720t0-di2650d151d4152148t11000l1-27.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tỉnh đoàn thăm, tặng quà gia đình chính sách, người có công với cách mạng",
+    "url": "https://baothanhhoa.vn/tinh-doan-tham-tang-qua-gia-dinh-chinh-sach-nguoi-co-cong-voi-cach-mang-313119.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tinh-doan-tham--w720t0-di2650d197d4164749t11200l1-207d4161314t1121.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -110,21 +110,21 @@
     "order": 100
   },
   {
-    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
-    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Trường học tổ chức tiết học lịch sử chuyên đề về sự kiện Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/truong-hoc-to-chuc-tiet-hoc-lich-su-chuyen-de-ve-su-kien-toan-quoc-khang-chien-312981.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
     "image": "https://baothanhhoa.vn/thumbnail/news/truong-hoc-to-c-w1200t0-di2650d205d3134901t11468l1-anh-man-hinh-207.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
+    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
     "visible": true,
     "pinned": false,
     "order": 100
