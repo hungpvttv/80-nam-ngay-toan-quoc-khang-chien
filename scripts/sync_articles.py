@@ -7,6 +7,8 @@ from datetime import datetime
 from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
 DEFAULT_TOPIC = "https://baothanhhoa.vn/topic/80-nam-ngay-toan-quoc-khang-chien-t68"
@@ -30,6 +32,21 @@ HEADERS = {
 }
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
+# Baothanhhoa.vn occasionally resets TLS connections from GitHub-hosted runners.
+# Retry transient connection failures and rate/server errors before failing the action.
+RETRY_POLICY = Retry(
+    total=6,
+    connect=6,
+    read=4,
+    status=4,
+    backoff_factor=2,
+    status_forcelist=(429, 500, 502, 503, 504),
+    allowed_methods=frozenset(["GET", "HEAD"]),
+    respect_retry_after_header=True,
+)
+ADAPTER = HTTPAdapter(max_retries=RETRY_POLICY, pool_connections=10, pool_maxsize=10)
+SESSION.mount("https://", ADAPTER)
+SESSION.mount("http://", ADAPTER)
 
 
 def read_json(path, fallback):
