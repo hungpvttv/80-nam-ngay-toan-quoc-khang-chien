@@ -20,11 +20,11 @@
     "order": 100
   },
   {
-    "title": "Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026)",
-    "url": "https://baothanhhoa.vn/video/le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19-12-1946-19-12-2026-313350.htm",
+    "title": "Từ hào khí Toàn quốc kháng chiến đến khát vọng phát triển",
+    "url": "https://baothanhhoa.vn/tu-hao-khi-toan-quoc-khang-chien-den-khat-vong-phat-trien-313335.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/le-ky-niem-80-n-w1200t0-di2650d369d6084731t11672l1-ky-niem-80-nam8.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tu-hao-khi-toan-w720t0-di2650d177d5213117t11200l1-177d5213113t1126.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -40,11 +40,11 @@
     "order": 100
   },
   {
-    "title": "Từ hào khí Toàn quốc kháng chiến đến khát vọng phát triển",
-    "url": "https://baothanhhoa.vn/tu-hao-khi-toan-quoc-khang-chien-den-khat-vong-phat-trien-313335.htm",
+    "title": "Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026)",
+    "url": "https://baothanhhoa.vn/video/le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19-12-1946-19-12-2026-313350.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tu-hao-khi-toan-w720t0-di2650d177d5213117t11200l1-177d5213113t1126.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/le-ky-niem-80-n-w1200t0-di2650d369d6084731t11672l1-ky-niem-80-nam8.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -80,21 +80,21 @@
     "order": 100
   },
   {
-    "title": "Sáng mãi tinh thần “Quyết tử để Tổ quốc quyết sinh”",
-    "url": "https://baothanhhoa.vn/sang-mai-tinh-than-quyet-tu-de-to-quoc-quyet-sinh-313175.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-18",
-    "image": "https://baothanhhoa.vn/thumbnail/news/sang-mai-tinh-t-w720t0-di2650d177d4202405t11200l1-177d4202358t1124.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Trưởng Ban Tuyên giáo Tỉnh ủy Đào Xuân Yên thăm, tặng quà nhân chứng lịch sử",
     "url": "https://baothanhhoa.vn/truong-ban-tuyen-giao-tinh-uy-dao-xuan-yen-tham-tang-qua-nhan-chung-lich-su-313272.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-18",
     "image": "https://baothanhhoa.vn/thumbnail/news/truong-ban-tuye-w720t0-di2650d197d5163113t11200l1-165d5155714t1121.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Sáng mãi tinh thần “Quyết tử để Tổ quốc quyết sinh”",
+    "url": "https://baothanhhoa.vn/sang-mai-tinh-than-quyet-tu-de-to-quoc-quyet-sinh-313175.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-18",
+    "image": "https://baothanhhoa.vn/thumbnail/news/sang-mai-tinh-t-w720t0-di2650d177d4202405t11200l1-177d4202358t1124.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -170,16 +170,6 @@
     "order": 100
   },
   {
-    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
-    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-16",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "80 năm Toàn quốc kháng chiến: Hai nhân chứng bách niên và lời thề mùa đông 1946",
     "url": "https://baothanhhoa.vn/80-nam-toan-quoc-khang-chien-hai-nhan-chung-bach-nien-va-loi-the-mua-dong-1946-312949.htm",
     "source": "Báo Thanh Hóa",
@@ -195,6 +185,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-16",
     "image": "https://baothanhhoa.vn/thumbnail/news/loi-hich-non-so-w720t0-di2650d177d2194520t1700l1-154d5125616t1134.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tri ân, tặng quà 100 nhân chứng lịch sử, người có công tiêu biểu",
+    "url": "https://baothanhhoa.vn/tri-an-tang-qua-100-nhan-chung-lich-su-nguoi-co-cong-tieu-bieu-312985.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-16",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-tang-qua-w720t0-di2650d197d3141359t1958l1-317d3135010t1955.webp",
     "visible": true,
     "pinned": false,
     "order": 100
