@@ -36,7 +36,7 @@
     "url": "https://www.youtube.com/shorts/60Qe72Ma1cE",
     "type": "YouTube Shorts",
     "visible": true,
-    "pinned": true,
+    "pinned": false,
     "order": 100
   },
   {
