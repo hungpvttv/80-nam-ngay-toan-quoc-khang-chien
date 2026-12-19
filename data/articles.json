@@ -30,21 +30,11 @@
     "order": 100
   },
   {
-    "title": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-313458.htm",
+    "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d245d6145353t35l1.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -60,21 +50,11 @@
     "order": 100
   },
   {
-    "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
+    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Với tinh thần Ngày Toàn quốc kháng chiến, phát triển đất nước hùng cường",
-    "url": "https://baothanhhoa.vn/tong-bi-thu-chu-tich-nuoc-to-lam-voi-tinh-than-ngay-toan-quoc-khang-chien-phat-trien-dat-nuoc-hung-cuong-313433.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tong-bi-thu-chu-w720t0-di2650d245d6133450t1820l1-4e3586f0e2b661e3.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -85,6 +65,26 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/thap-nen-tri-an-w720t0-di2650d207d6202752t11200l1-207d6202700t1124.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-313458.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d245d6145353t35l1.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Với tinh thần Ngày Toàn quốc kháng chiến, phát triển đất nước hùng cường",
+    "url": "https://baothanhhoa.vn/tong-bi-thu-chu-tich-nuoc-to-lam-voi-tinh-than-ngay-toan-quoc-khang-chien-phat-trien-dat-nuoc-hung-cuong-313433.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tong-bi-thu-chu-w720t0-di2650d245d6133450t1820l1-4e3586f0e2b661e3.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -150,16 +150,6 @@
     "order": 100
   },
   {
-    "title": "Tri ân những cống hiến, hi sinh vì độc lập, tự do của dân tộc",
-    "url": "https://baothanhhoa.vn/tri-an-nhung-cong-hien-hi-sinh-vi-doc-lap-tu-do-cua-dan-toc-313159.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-nhung-co-w720t0-di2650d197d4165137t11200l1-279d4164019t1126.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tỉnh đoàn thăm, tặng quà gia đình chính sách, người có công với cách mạng",
     "url": "https://baothanhhoa.vn/tinh-doan-tham-tang-qua-gia-dinh-chinh-sach-nguoi-co-cong-voi-cach-mang-313119.htm",
     "source": "Báo Thanh Hóa",
@@ -195,6 +185,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Tri ân những cống hiến, hi sinh vì độc lập, tự do của dân tộc",
+    "url": "https://baothanhhoa.vn/tri-an-nhung-cong-hien-hi-sinh-vi-doc-lap-tu-do-cua-dan-toc-313159.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-17",
+    "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-nhung-co-w720t0-di2650d197d4165137t11200l1-279d4164019t1126.webp",
     "visible": true,
     "pinned": false,
     "order": 100
