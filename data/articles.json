@@ -1,10 +1,10 @@
 [
   {
-    "title": "Mạch nguồn sức mạnh",
-    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
+    "title": "Phường Đông Quang tổ chức các hoạt động tri ân",
+    "url": "https://baothanhhoa.vn/video/phuong-dong-quang-to-chuc-cac-hoat-dong-tri-an-313604.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-dong-qua-w1200t0-di2650d370d0194456t11920l1-phuong-ong-quan4.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -15,6 +15,46 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Mạch nguồn sức mạnh",
+    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Thắp nến tri ân các Anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/thap-nen-tri-an-cac-anh-hung-liet-si-313486.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/thap-nen-tri-an-w720t0-di2650d207d6202752t11200l1-207d6202700t1124.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-313458.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d245d6145353t35l1.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -35,36 +75,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Thắp nến tri ân các Anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/thap-nen-tri-an-cac-anh-hung-liet-si-313486.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/thap-nen-tri-an-w720t0-di2650d207d6202752t11200l1-207d6202700t1124.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
-    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -100,11 +110,21 @@
     "order": 100
   },
   {
-    "title": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-313458.htm",
+    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
+    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d245d6145353t35l1.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -175,26 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/tri-an-nhung-co-w720t0-di2650d197d4165137t11200l1-279d4164019t1126.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Tỉnh đoàn thăm, tặng quà gia đình chính sách, người có công với cách mạng",
-    "url": "https://baothanhhoa.vn/tinh-doan-tham-tang-qua-gia-dinh-chinh-sach-nguoi-co-cong-voi-cach-mang-313119.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/tinh-doan-tham--w720t0-di2650d197d4164749t11200l1-207d4161314t1121.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Những “địa chỉ đỏ” ghi dấu lịch sử Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/nhung-dia-chi-do-ghi-dau-lich-su-ngay-toan-quoc-khang-chien-313129.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/nhung-dia-chi-d-w720t0-di2650d177d4141253t1800l1-557593861-121414.webp",
     "visible": true,
     "pinned": false,
     "order": 100
