@@ -1,10 +1,20 @@
 [
   {
-    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
-    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
+    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
+    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -40,11 +50,31 @@
     "order": 100
   },
   {
+    "title": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh",
+    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-313458.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d245d6145353t35l1.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
     "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
+    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -60,31 +90,11 @@
     "order": 100
   },
   {
-    "title": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh",
-    "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-cua-chu-tich-ho-chi-minh-313458.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d245d6145353t35l1.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Thắp nến tri ân các Anh hùng liệt sĩ",
     "url": "https://baothanhhoa.vn/thap-nen-tri-an-cac-anh-hung-liet-si-313486.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/thap-nen-tri-an-w720t0-di2650d207d6202752t11200l1-207d6202700t1124.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-17",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-hau-phuong-t-w720t0-di2650d177d3212805t11200l1-177d3212752t1129.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Lan tỏa ký ức toàn quốc kháng chiến trong các cơ sở giáo dục",
-    "url": "https://baothanhhoa.vn/lan-toa-ky-uc-toan-quoc-khang-chien-trong-cac-co-so-giao-duc-313043.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-ky-uc-t-w720t0-di2650d177d3213154t11200l1-177d3213147t1126.webp",
     "visible": true,
     "pinned": false,
     "order": 100
