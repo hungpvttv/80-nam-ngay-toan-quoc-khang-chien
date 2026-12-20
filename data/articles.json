@@ -10,16 +10,6 @@
     "order": 100
   },
   {
-    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Mạch nguồn sức mạnh",
     "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
     "source": "Báo Thanh Hóa",
@@ -35,6 +25,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -80,21 +80,21 @@
     "order": 100
   },
   {
-    "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Từ hào khí Toàn quốc kháng chiến đến khát vọng phát triển",
     "url": "https://baothanhhoa.vn/tu-hao-khi-toan-quoc-khang-chien-den-khat-vong-phat-trien-313335.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-hao-khi-toan-w720t0-di2650d177d5213117t11200l1-177d5213113t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Xã Quảng Ninh thắp nến tri ân, tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/xa-quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313490.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/xa-quang-ninh-t-w720t0-di2650d197d6223119t11164l1-248d6204842t1116.webp",
     "visible": true,
     "pinned": false,
     "order": 100
