@@ -10,26 +10,6 @@
     "order": 100
   },
   {
-    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
-    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Phường Đông Quang tổ chức các hoạt động tri ân",
     "url": "https://baothanhhoa.vn/video/phuong-dong-quang-to-chuc-cac-hoat-dong-tri-an-313604.htm",
     "source": "Báo Thanh Hóa",
@@ -45,6 +25,26 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
+    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -120,16 +120,6 @@
     "order": 100
   },
   {
-    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
-    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tinh thần Toàn quốc kháng chiến - Sức mạnh Việt Nam trong kỷ nguyên mới",
     "url": "https://baothanhhoa.vn/tinh-than-toan-quoc-khang-chien-suc-manh-viet-nam-trong-ky-nguyen-moi-313333.htm",
     "source": "Báo Thanh Hóa",
@@ -140,11 +130,11 @@
     "order": 100
   },
   {
-    "title": "Phó Chủ tịch UBND tỉnh Đầu Thanh Tùng thăm, tặng quà thương binh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/pho-chu-tich-ubnd-tinh-dau-thanh-tung-tham-tang-qua-thuong-binh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313276.htm",
+    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
+    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-18",
-    "image": "https://baothanhhoa.vn/thumbnail/news/pho-chu-tich-ub-w720t0-di2650d197d5162212t11200l1-157d5161114t1127.webp",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -155,6 +145,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-18",
     "image": "https://baothanhhoa.vn/thumbnail/news/truong-ban-tuye-w720t0-di2650d197d5163113t11200l1-165d5155714t1121.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Phó Chủ tịch UBND tỉnh Đầu Thanh Tùng thăm, tặng quà thương binh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/pho-chu-tich-ubnd-tinh-dau-thanh-tung-tham-tang-qua-thuong-binh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313276.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-18",
+    "image": "https://baothanhhoa.vn/thumbnail/news/pho-chu-tich-ub-w720t0-di2650d197d5162212t11200l1-157d5161114t1127.webp",
     "visible": true,
     "pinned": false,
     "order": 100
