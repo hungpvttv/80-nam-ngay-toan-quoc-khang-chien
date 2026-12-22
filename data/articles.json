@@ -20,26 +20,6 @@
     "order": 100
   },
   {
-    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
-    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Mạch nguồn sức mạnh",
-    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
     "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
     "source": "Báo Thanh Hóa",
@@ -55,6 +35,26 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/phuong-dong-qua-w1200t0-di2650d370d0194456t11920l1-phuong-ong-quan4.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
+    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Mạch nguồn sức mạnh",
+    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
     "visible": true,
     "pinned": false,
     "order": 100
