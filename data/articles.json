@@ -1,10 +1,40 @@
 [
   {
+    "title": "Xây lầu thắng lợi trên nền Nhân dân",
+    "url": "https://baothanhhoa.vn/xay-lau-thang-loi-tren-nen-nhan-dan-313311.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-22",
+    "image": "https://baothanhhoa.vn/thumbnail/news/xay-lau-thang-l-w720t0-di2650d177d5202449t11200l1-177d5202445t1128.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Son sắt lời thề kháng chiến, kiến quốc",
     "url": "https://baothanhhoa.vn/son-sat-loi-the-khang-chien-kien-quoc-313310.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-21",
     "image": "https://baothanhhoa.vn/thumbnail/news/son-sat-loi-the-w720t0-di2650d177d5202145t11200l1-1797386959284-25.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
+    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -30,21 +60,11 @@
     "order": 100
   },
   {
-    "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
-    "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
+    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
+    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
     "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -130,16 +150,6 @@
     "order": 100
   },
   {
-    "title": "Phường Quảng Phú: Những ngọn nến tri ân, thắp sáng đạo lý “Uống nước nhớ nguồn”",
-    "url": "https://baothanhhoa.vn/phuong-quang-phu-nhung-ngon-nen-tri-an-thap-sang-dao-ly-uong-nuoc-nho-nguon-313507.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/phuong-quang-ph-w1200t0-di2650d197d6221254t12000l1-197d6221243t1258.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Trưởng Ban Tuyên giáo Tỉnh ủy Đào Xuân Yên thăm, tặng quà nhân chứng lịch sử",
     "url": "https://baothanhhoa.vn/truong-ban-tuyen-giao-tinh-uy-dao-xuan-yen-tham-tang-qua-nhan-chung-lich-su-313272.htm",
     "source": "Báo Thanh Hóa",
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-18",
     "image": "https://baothanhhoa.vn/thumbnail/news/sang-mai-tinh-t-w720t0-di2650d177d4202405t11200l1-177d4202358t1124.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Nhiều hoạt động của tuổi trẻ Thanh Hóa nhân Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/nhieu-hoat-dong-cua-tuoi-tre-thanh-hoa-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313157.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-17",
-    "image": "https://baothanhhoa.vn/thumbnail/news/nhieu-hoat-dong-w720t0-di2650d151d4152148t11000l1-27.webp",
     "visible": true,
     "pinned": false,
     "order": 100
