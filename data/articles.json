@@ -40,21 +40,21 @@
     "order": 100
   },
   {
-    "title": "Mạch nguồn sức mạnh",
-    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Toàn quốc kháng chiến - mạch nguồn sức mạnh đại đoàn kết toàn dân tộc",
     "url": "https://baothanhhoa.vn/toan-quoc-khang-chien-mach-nguon-suc-manh-dai-doan-ket-toan-dan-toc-313309.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Mạch nguồn sức mạnh",
+    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -100,16 +100,6 @@
     "order": 100
   },
   {
-    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Với tinh thần Ngày Toàn quốc kháng chiến, phát triển đất nước hùng cường",
     "url": "https://baothanhhoa.vn/tong-bi-thu-chu-tich-nuoc-to-lam-voi-tinh-than-ngay-toan-quoc-khang-chien-phat-trien-dat-nuoc-hung-cuong-313433.htm",
     "source": "Báo Thanh Hóa",
@@ -125,6 +115,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/tu-hao-khi-toan-w720t0-di2650d177d5213117t11200l1-177d5213113t1126.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -160,6 +160,16 @@
     "order": 100
   },
   {
+    "title": "Phó Chủ tịch UBND tỉnh Đầu Thanh Tùng thăm, tặng quà thương binh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/pho-chu-tich-ubnd-tinh-dau-thanh-tung-tham-tang-qua-thuong-binh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313276.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-18",
+    "image": "https://baothanhhoa.vn/thumbnail/news/pho-chu-tich-ub-w720t0-di2650d197d5162212t11200l1-157d5161114t1127.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Đoàn đại biểu tỉnh Thanh Hóa dâng hoa, dâng hương nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
     "url": "https://baothanhhoa.vn/doan-dai-bieu-tinh-thanh-hoa-dang-hoa-dang-huong-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313222.htm",
     "source": "Báo Thanh Hóa",
@@ -175,16 +185,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-18",
     "image": "https://baothanhhoa.vn/thumbnail/news/loi-keu-goi-toa-w720t0-di2650d205d5093542t04179l1-download3.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Phó Chủ tịch UBND tỉnh Đầu Thanh Tùng thăm, tặng quà thương binh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/pho-chu-tich-ubnd-tinh-dau-thanh-tung-tham-tang-qua-thuong-binh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313276.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-18",
-    "image": "https://baothanhhoa.vn/thumbnail/news/pho-chu-tich-ub-w720t0-di2650d197d5162212t11200l1-157d5161114t1127.webp",
     "visible": true,
     "pinned": false,
     "order": 100
