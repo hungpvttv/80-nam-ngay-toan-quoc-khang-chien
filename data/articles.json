@@ -20,21 +20,21 @@
     "order": 100
   },
   {
-    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Phường Đông Quang tổ chức các hoạt động tri ân",
     "url": "https://baothanhhoa.vn/video/phuong-dong-quang-to-chuc-cac-hoat-dong-tri-an-313604.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/phuong-dong-qua-w1200t0-di2650d370d0194456t11920l1-phuong-ong-quan4.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -110,16 +110,6 @@
     "order": 100
   },
   {
-    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-19",
-    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Từ hào khí Toàn quốc kháng chiến đến khát vọng phát triển",
     "url": "https://baothanhhoa.vn/tu-hao-khi-toan-quoc-khang-chien-den-khat-vong-phat-trien-313335.htm",
     "source": "Báo Thanh Hóa",
@@ -135,6 +125,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-19",
     "image": "https://baothanhhoa.vn/thumbnail/news/le-ky-niem-80-n-w1200t0-di2650d369d6084731t11672l1-ky-niem-80-nam8.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Lan tỏa hào khí Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/lan-toa-hao-khi-ngay-toan-quoc-khang-chien-313385.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-19",
+    "image": "https://baothanhhoa.vn/thumbnail/news/lan-toa-hao-khi-w720t0-di2650d197d6122241t11200l1-157d6102317t1128.webp",
     "visible": true,
     "pinned": false,
     "order": 100
