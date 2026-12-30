@@ -20,16 +20,6 @@
     "order": 100
   },
   {
-    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
-    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
     "title": "Phường Đông Quang tổ chức các hoạt động tri ân",
     "url": "https://baothanhhoa.vn/video/phuong-dong-quang-to-chuc-cac-hoat-dong-tri-an-313604.htm",
     "source": "Báo Thanh Hóa",
@@ -40,11 +30,11 @@
     "order": 100
   },
   {
-    "title": "Mạch nguồn sức mạnh",
-    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
+    "title": "Quảng Ninh ''Thắp nến tri ân'' tưởng nhớ các anh hùng liệt sĩ",
+    "url": "https://baothanhhoa.vn/video/quang-ninh-thap-nen-tri-an-tuong-nho-cac-anh-hung-liet-si-313607.htm",
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
-    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
+    "image": "https://baothanhhoa.vn/thumbnail/news/quang-ninh-thap-w1200t0-di2650d370d0195310t11920l1-quang-ninh-thap7.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -55,6 +45,16 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-20",
     "image": "https://baothanhhoa.vn/thumbnail/news/toan-quoc-khang-w720t0-di2650d177d5201754t11200l1-1797386958621-24.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
+    "title": "Mạch nguồn sức mạnh",
+    "url": "https://baothanhhoa.vn/mach-nguon-suc-manh-313306.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-20",
+    "image": "https://baothanhhoa.vn/thumbnail/news/mach-nguon-suc--w720t0-di2650d177d5200741t1889l1-154d5125616t1131.webp",
     "visible": true,
     "pinned": false,
     "order": 100
@@ -170,6 +170,16 @@
     "order": 100
   },
   {
+    "title": "Đoàn đại biểu tỉnh Thanh Hóa dâng hoa, dâng hương nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+    "url": "https://baothanhhoa.vn/doan-dai-bieu-tinh-thanh-hoa-dang-hoa-dang-huong-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313222.htm",
+    "source": "Báo Thanh Hóa",
+    "date": "2026-12-18",
+    "image": "https://baothanhhoa.vn/thumbnail/news/doan-dai-bieu-t-w720t0-di2650d205d5091650t11199l1-205d5091645t1112.webp",
+    "visible": true,
+    "pinned": false,
+    "order": 100
+  },
+  {
     "title": "Lời kêu gọi Toàn quốc kháng chiến: Dấu mốc chủ nghĩa anh hùng cách mạng Thanh Hóa trong thời đại Hồ Chí Minh",
     "url": "https://baothanhhoa.vn/loi-keu-goi-toan-quoc-khang-chien-dau-moc-chu-nghia-anh-hung-cach-mang-thanh-hoa-trong-thoi-dai-ho-chi-minh-313220.htm",
     "source": "Báo Thanh Hóa",
@@ -185,16 +195,6 @@
     "source": "Báo Thanh Hóa",
     "date": "2026-12-18",
     "image": "https://baothanhhoa.vn/thumbnail/news/sang-mai-tinh-t-w720t0-di2650d177d4202405t11200l1-177d4202358t1124.webp",
-    "visible": true,
-    "pinned": false,
-    "order": 100
-  },
-  {
-    "title": "Đoàn đại biểu tỉnh Thanh Hóa dâng hoa, dâng hương nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
-    "url": "https://baothanhhoa.vn/doan-dai-bieu-tinh-thanh-hoa-dang-hoa-dang-huong-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-313222.htm",
-    "source": "Báo Thanh Hóa",
-    "date": "2026-12-18",
-    "image": "https://baothanhhoa.vn/thumbnail/news/doan-dai-bieu-t-w720t0-di2650d205d5091650t11199l1-205d5091645t1112.webp",
     "visible": true,
     "pinned": false,
     "order": 100
